@@ -6,7 +6,7 @@ export default function VolunteerPage() {
   const faqs = [
     {
       q: "Where is Hawkez Haven located?",
-      a: "We are based on a private property in Ashhurst, <strong>North Island</strong>, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property.",
+      a: <>We are based on a private property in Ashhurst, <strong>North Island</strong>, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property.</>,
     },
     {
       q: "Do I need previous horse experience?",
