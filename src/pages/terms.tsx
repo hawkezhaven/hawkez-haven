@@ -35,7 +35,7 @@ export default function TermsPage() {
 
           <h2 className="mt-10 font-serif text-2xl text-[#1a1a18]">Contact</h2>
           <p className="mt-3">Questions about these terms can be sent to <a className="text-[#8c6e1e] underline" href="mailto:hawkezhaven@gmail.com">hawkezhaven@gmail.com</a> or 020 4053 6441.</p>
-          <p className="mt-3">Hawkez Haven is based at 117 North Street, Ashhurst, Manawatū 4810, New Zealand.</p>
+          <p className="mt-3">Hawkez Haven is based at 117 North Street, Ashhurst, <strong>North Island</strong>, Manawatū 4810, New Zealand.</p>
 
           <p className="mt-10 pt-8 border-t border-[#ddd4be]/60 text-sm"><Link className="text-[#8c6e1e] underline" to="/privacy">Read our Privacy Statement</Link> · <Link className="text-[#8c6e1e] underline" to="/contact">Contact Hawkez Haven</Link></p>
         </article>
