@@ -6,7 +6,7 @@ const DEFAULT_TITLE = "Hawkez Haven | Equine Rescue & Rehabilitation in New Zeal
 const DEFAULT_DESCRIPTION =
   "Hawkez Haven is a New Zealand horse rescue and rehabilitation organisation. We rescue, rehabilitate and rehome horses, giving every horse a second chance.";
 const AI_KEYWORDS =
-  "horse rescue New Zealand, horse rescue organisation NZ, equine rescue New Zealand, horse rehabilitation NZ, rescued horse adoption NZ, adopt a rescued horse in NZ, responsible horse rehoming, equine rehabilitation, horsemanship, horse riding lessons, horse care education, groundwork, Ashhurst, Manawatu";
+  "horse rescue New Zealand, horse rescue organisation NZ, equine rescue New Zealand, horse rehabilitation NZ, rescued horse adoption NZ, adopt a rescued horse in NZ, responsible horse rehoming, equine rehabilitation, horsemanship, horse riding lessons, horse care education, groundwork, Ashhurst, North Island, Manawatu";
 
 type Meta = { title: string; description: string; canonical?: string };
 
@@ -71,13 +71,13 @@ const EDUCATION_FAQS = [
   ["What does an experience cost?", "Current introductory prices are listed on the Education & Horsemanship page. Prices may change as the programme grows, and the current price will be confirmed when you book. Some experiences are described as an experience contribution because they directly support the horses in our care."],
   ["Can I combine experiences?", "Yes. If you book Horse Care Discovery, you can also book Groundwork & Connection for a preferred future date and receive the available bundle discount. Ask about the Build Your Hawkez Haven Experience option when enquiring."],
   ["How many people can attend?", "Group sizes are kept small. The maximum number is listed for each experience."],
-  ["Where are sessions held?", "All experiences take place at Hawkez Haven in Ashhurst, Manawatū, New Zealand, by appointment only."],
+  ["Where are sessions held?", "All experiences take place at Hawkez Haven in Ashhurst, North Island, Manawatū, New Zealand, by appointment only."],
   ["What should I wear?", "Closed-toe shoes are required and long trousers are recommended. We will tell you about any additional safety equipment needed."],
   ["How do I book?", "Use the enquiry form on the page to tell us which experience you want, how many people are attending and your preferred dates. We'll confirm availability and payment details before your booking is finalised."],
 ] as const;
 
 const VOLUNTEER_FAQS = [
-  ["Where is Hawkez Haven located?", "We are based on a private property in Ashhurst, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property."],
+  ["Where is Hawkez Haven located?", "We are based on a private property in Ashhurst, North Island, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property."],
   ["Do I need previous horse experience?", "Not necessarily. We welcome enthusiastic helpers for property maintenance, gear care, and supervised horse care. For handling sensitive horses or assisting with rehabilitation groundwork, prior horse experience is valued."],
   ["What is the time commitment?", "We offer flexible volunteering opportunities. Some volunteers join us for scheduled weekend working bees, while others commit to regular weekly or fortnightly sessions."],
   ["Do you offer on-site accommodation or international placements?", "Because we are an independent, private rescue facility, we do not currently have on-site volunteer accommodation or host international exchange programs. Our roles are suited for local day volunteers."],

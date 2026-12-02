@@ -11,7 +11,7 @@ const FAQ_SECTIONS = [
       },
       {
         q: "Where is Hawkez Haven located?",
-        a: <>Hawkez Haven is based in Ashhurst, Manawatū, New Zealand. We work with suitable homes and supporters beyond the local area as well.</>,
+        a: <>Hawkez Haven is based in Ashhurst, <strong>North Island</strong>, Manawatū, New Zealand. We work with suitable homes and supporters beyond the local area as well.</>,
       },
       {
         q: "What does Hawkez Haven do?",

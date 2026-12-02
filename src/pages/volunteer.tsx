@@ -6,7 +6,7 @@ export default function VolunteerPage() {
   const faqs = [
     {
       q: "Where is Hawkez Haven located?",
-      a: "We are based on a private property in Ashhurst, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property.",
+      a: <>We are based on a private property in Ashhurst, <strong>North Island</strong>, in the Manawatū region of New Zealand (just a short drive from Palmerston North). Volunteers arrange their own transport to and from the property.</>,
     },
     {
       q: "Do I need previous horse experience?",
@@ -39,7 +39,7 @@ export default function VolunteerPage() {
             Some of the best days are spent with horses.
           </h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Our volunteers are the heartbeat of Hawkez Haven in Ashhurst, Manawatū. Whether you're here to learn, to help, or simply to connect with horses in a calm environment — there is a place for you, whatever your experience level.
+            Our volunteers are the heartbeat of Hawkez Haven in Ashhurst, <strong>North Island</strong>, Manawatū. Whether you're here to learn, to help, or simply to connect with horses in a calm environment — there is a place for you, whatever your experience level.
           </p>
         </div>
       </section>

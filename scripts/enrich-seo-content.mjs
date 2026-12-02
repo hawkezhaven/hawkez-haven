@@ -94,7 +94,7 @@ const content = {
       ["New Zealand Horse Rescue and Rehabilitation", "Hawkez Haven is a New Zealand equine rescue, rehabilitation and responsible rehoming organisation focused on welfare, patience, education and long-term outcomes."],
       ["How Do I Contact Hawkez Haven About a Rescue Horse?", "The contact page is the starting point for enquiries about rescue, adoption, fostering, sponsorship, volunteering and horse education. Providing useful details about your situation helps Hawkez Haven understand your enquiry and respond appropriately."],
       ["What Information Should I Include in an Enquiry?", "For an adoption or foster enquiry, useful information can include your location, horse experience, property or grazing arrangements, the type of horse you are looking for and what you hope to do with the horse. For a surrender or welfare enquiry, explain the horse's circumstances and any known health, handling or management needs."],
-      ["Where Is Hawkez Haven Located?", "Hawkez Haven is based in Ashhurst in the Manawatū-Whanganui region of New Zealand. Enquiries can be made about horses, support and education, with suitability and welfare considered individually rather than assuming every service or placement is available to every person."]
+      ["Where Is Hawkez Haven Located?", "Hawkez Haven is based in Ashhurst, North Island, in the Manawatū-Whanganui region of New Zealand. Enquiries can be made about horses, support and education, with suitability and welfare considered individually rather than assuming every service or placement is available to every person."]
     ]
   }
 };
