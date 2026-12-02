@@ -15,7 +15,7 @@ export default function ContactPage() {
             At Hawkez Haven, home to all our horses.
           </h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-xl leading-relaxed">
-            We are a small, privately run equine rescue based in Ashhurst, New Zealand. We care for horses daily and work full-time — responses may take 24–72 hours.
+            We are a small, privately run equine rescue based in Ashhurst, <strong>North Island</strong>, <strong>North Island</strong>, New Zealand. We care for horses daily and work full-time — responses may take 24–72 hours.
           </p>
         </div>
       </section>
@@ -29,7 +29,7 @@ export default function ContactPage() {
               <MapPin size={18} className="text-[#b8922a] mt-0.5 shrink-0" />
               <div>
                 <p className="font-medium text-[#1a1a18] mb-1">Location</p>
-                <p>117 North Street, Ashhurst, Manawatū 4810, New Zealand</p>
+                <p>117 North Street, Ashhurst, <strong>North Island</strong>, Manawatū 4810, New Zealand</p>
                 <p className="text-xs text-[#4a4a42]/70 mt-1">Visits are by appointment only. We're a working property — please let us know before dropping in.</p>
               </div>
             </li>
@@ -83,10 +83,10 @@ export default function ContactPage() {
         <div>
           <div className="mb-12">
             <h2 className="font-serif text-3xl text-[#1a1a18] mb-3">Find Hawkez Haven</h2>
-            <p className="text-sm text-[#4a4a42] mb-6">117 North Street, Ashhurst, Manawatū 4810, New Zealand</p>
+            <p className="text-sm text-[#4a4a42] mb-6">117 North Street, Ashhurst, <strong>North Island</strong>, Manawatū 4810, New Zealand</p>
             <div className="overflow-hidden rounded-2xl border border-[#1a1a18]/10 shadow-sm bg-white">
               <iframe
-                title="Map showing Hawkez Haven at 117 North Street, Ashhurst, Manawatū"
+                title="Map showing Hawkez Haven at 117 North Street, Ashhurst, <strong>North Island</strong>, Manawatū"
                 src="https://www.google.com/maps?q=117+North+Street,+Ashhurst,+Manawatu+4810,+New+Zealand&output=embed"
                 className="w-full h-[320px] md:h-[380px] border-0"
                 loading="lazy"
