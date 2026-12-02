@@ -36,7 +36,7 @@ export default function PrivacyPage() {
 
           <h2 className="mt-10 font-serif text-2xl text-[#1a1a18]">Contact us</h2>
           <p className="mt-3">For privacy questions or an access/correction request, contact Hawkez Haven at <a className="text-[#8c6e1e] underline" href="mailto:hawkezhaven@gmail.com">hawkezhaven@gmail.com</a> or 020 4053 6441.</p>
-          <p className="mt-3">Hawkez Haven is based at 117 North Street, Ashhurst, Manawatū 4810, New Zealand.</p>
+          <p className="mt-3">Hawkez Haven is based at 117 North Street, Ashhurst, <strong>North Island</strong>, Manawatū 4810, New Zealand.</p>
 
           <p className="mt-10 pt-8 border-t border-[#ddd4be]/60 text-sm"><Link className="text-[#8c6e1e] underline" to="/terms">Read our Terms of Use</Link> · <Link className="text-[#8c6e1e] underline" to="/contact">Contact Hawkez Haven</Link></p>
         </article>
