@@ -3,7 +3,8 @@
   "buildCommand": "npm run build",
   "redirects": [
     { "source": "/experiences", "destination": "/education", "permanent": true },
-    { "source": "/shop", "destination": "/support", "permanent": true }
+    { "source": "/shop", "destination": "/support", "permanent": true },
+    { "source": "/enquire", "destination": "/contact", "permanent": true }
   ],
   "headers": [
     {
