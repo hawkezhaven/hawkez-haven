@@ -23,10 +23,13 @@ const horseReplacements = [
 ];
 
 for (const [from, to] of horseReplacements) {
-  if (!horseContent.includes(from)) {
+  // Keep this prebuild script safe to rerun after a horse profile has been
+  // updated directly in the source. An already-applied replacement is valid.
+  if (horseContent.includes(from)) {
+    horseContent = horseContent.replace(from, to);
+  } else if (!horseContent.includes(to)) {
     throw new Error(`Expected horse content was not found: ${from}`);
   }
-  horseContent = horseContent.replace(from, to);
 }
 
 fs.writeFileSync(horsePath, horseContent);
