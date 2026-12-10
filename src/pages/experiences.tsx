@@ -23,7 +23,7 @@ const EXPERIENCE_OPTIONS: string[] = [
   "Jasper & Onyx — Little Minis",
   "Volunteer Application",
   "The Horse Pamper Session",
-  "The Horse Confidence Challenge",
+  "Ground Time — Simply Being with Horses",
   "Behind the Rescue",
 ];
 
@@ -84,17 +84,17 @@ const EXPERIENCES: Experience[] = [
     learn: ["Choosing and using grooming tools", "Coat, mane and tail care", "Recognising signs of relaxation and discomfort", "Safe positioning and respectful interaction", "Making grooming a positive experience for the horse"],
   },
   {
-    id: "confidence-challenge",
-    title: "The Horse Confidence Challenge",
-    subtitle: "Build confidence through groundwork and obstacles",
+    id: "ground-time",
+    title: "Ground Time — Simply Being with Horses",
+    subtitle: "Quiet connection, groundwork and time together",
     duration: "1 hour",
     price: "Optional donation",
     priceNote: "",
     maxPeople: "Up to 2 participants",
-    level: "Beginners and returning horse handlers",
+    level: "Beginners welcome — no riding or previous experience needed",
     available: true,
-    desc: "A fun, guided groundwork session using simple poles, cones and obstacles to explore communication, timing and confidence with a suitable horse. There is no riding involved. Activities are adapted to the participant and horse, with no pressure to complete an obstacle and plenty of time to pause. Bookings are confirmed in advance and the session goes ahead only when conditions and horse welfare allow.",
-    learn: ["Leading with calm, clear communication", "Personal space and safe positioning", "Introducing poles and simple obstacles", "Building confidence without force or rushing", "Recognising when a horse needs a break"],
+    desc: "Not everyone wants to ride — sometimes people simply want to spend time with horses. This relaxed, guided experience is about being around a suitable horse, getting to know their personality, brushing and grooming, walking alongside them where appropriate, and learning to understand their body language. There is no riding, no performance and no pressure to achieve anything. You can take your time, ask questions, enjoy their company and learn simple, respectful groundwork at a pace that suits both you and the horse. Every session is booked and confirmed in advance, and the horse is chosen according to suitability and welfare on the day.",
+    learn: ["Spending quiet, unrushed time with a horse", "Brushing and gentle grooming", "Understanding horse body language and personal space", "Walking alongside a horse where suitable", "Simple, calm groundwork and connection"],
   },
   {
     id: "behind-the-rescue",
@@ -112,7 +112,7 @@ const EXPERIENCES: Experience[] = [
 ];
 
 const FAQS = [
-  ["Do I need horse experience?", "No experience is needed for some activities. Each listing explains the level expected, and we will confirm suitability before accepting a booking."],
+  ["Do I need horse experience?", "No experience is needed for Ground Time, the pamper session or some other activities. Each listing explains the level expected, and we will confirm suitability before accepting a booking."],
   ["Do I need to book?", "Yes. Every lesson, activity, visit and volunteer induction must be arranged and confirmed in advance. We do not accept drop-ins or unannounced visitors."],
   ["Can I ride during an experience?", "Riding is only included in a booked riding lesson. Other activities are non-ridden unless we specifically agree otherwise in advance."],
   ["Are the activities suitable for children?", "Some activities are suitable for children. Please include each participant's age in your enquiry so we can confirm what is appropriate. Children must have an accompanying responsible adult where required."],
