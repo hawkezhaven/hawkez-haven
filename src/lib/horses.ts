@@ -850,7 +850,7 @@ And we have all the time in the world to meet her.`,
   {
     id: "electra",
     name: "Electra",
-    status: "Future Rehoming Candidate",
+    status: "Under Assessment",
     sex: "Mare",
     breed: "Thoroughbred",
     journeyBegan: "2025",
@@ -868,7 +868,7 @@ And we have all the time in the world to meet her.`,
     age: "6 years",
     colour: "Dark Bay",
     image: "/images/miss-ele.jpg",
-    lookingForward: "Electra is a future rehoming candidate. When ready, her future home will require horse experience and an understanding of sensitive, intelligent mares.",
+    lookingForward: "Electra is currently under assessment as she continues her rehabilitation and confidence-building. Her physical comfort, soundness and wellbeing will guide any decisions about her future; there is no rush to decide what comes next.",
     fullStory: `Electra arrived at Hawkez Haven alongside Diablo.
 
 She was still just a baby herself — a young mare with a body that had yet to fill out and a mind that had yet to learn that the world could be a safe place.
