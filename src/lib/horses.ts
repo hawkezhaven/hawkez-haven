@@ -1,4 +1,4 @@
-export type HorseStatus = "Permanent Resident" | "Long-term Lease" | "Future Rehoming Candidate" | "Available for Adoption" | "Available for Foster or Lease" | "Under Assessment" | "Placement Confirmed";
+export type HorseStatus = "Permanent Resident" | "Long-term Lease" | "Future Rehoming Candidate" | "Available for Adoption" | "Available for Foster or Lease" | "Available for Lease" | "Under Assessment" | "Placement Confirmed";
 
 export type Horse = {
   id: string;
@@ -96,12 +96,13 @@ Care, Health & Well-being:
   {
     id: "haven",
     name: "Haven",
-    status: "Permanent Resident",
+    status: "Available for Lease",
+    availability: "6–12 month lease • Hawkez Haven retains ownership",
     sex: "Mare",
     breed: "Thoroughbred",
     journeyBegan: "2026",
     tagline: "Sweet, trustworthy, and endlessly kind.",
-    description: "Our gentle teaching mare and confidence builder, helping riders develop connection and trust.",
+    description: "A gentle, trustworthy Thoroughbred mare being considered for a suitable 6–12 month lease home. She remains a Hawkez Haven horse.",
     storyTitle: "Haven - The Horse Who Found Her Place",
     disciplines: [
       "Confidence Building",
@@ -114,7 +115,7 @@ Care, Health & Well-being:
     age: "13 years",
     colour: "Dark Bay",
     image: "/images/haven.jpg",
-    lookingForward: "Haven remains a forever resident of Hawkez Haven, continuing her vital role in our Teaching Team to help riders build genuine confidence and connection.",
+    lookingForward: "Haven is being considered for a suitable 6–12 month lease. She will remain owned by Hawkez Haven, with any arrangement carefully matched to her needs and reviewed by agreement. Her longer-term place with us will be considered as we explore securing additional land, and she will always have the security of returning to Hawkez Haven when the lease ends or if circumstances change.",
     fullStory: `Not all horses that arrive at Hawkez Haven have been neglected or mistreated.
 
 Some simply find themselves in the wrong hands, misunderstood, or placed in homes that are not equipped to understand who they truly are.
@@ -145,7 +146,7 @@ Over the following months, Haven transformed into a completely different horse. 
 
 Before long, Haven was happily heading out for rides on the road and eventually helping to teach others through riding lessons here and there.
 
-Today, Haven is one of our forever girls.
+Today, Haven is a much-loved part of Hawkez Haven.
 
 She reminds us that not every horse needs saving from physical hardship. Sometimes, they simply need someone willing to understand them, to believe in them, and to show them that partnership is possible.
 
@@ -159,7 +160,7 @@ Today, she knows she doesn't have to.
 
 She is home.
 
-And she will always have a place at Hawkez Haven.
+Hawkez Haven will remain her home base, with her future arrangements guided by her wellbeing.
 
 Care, Health & Well-being:
 
