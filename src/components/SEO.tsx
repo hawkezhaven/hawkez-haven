@@ -2,9 +2,9 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const SITE = "https://hawkezhaven.org";
-const DEFAULT_TITLE = "Hawkez Haven | Equine Rescue & Rehabilitation in New Zealand";
+const DEFAULT_TITLE = "Hawkez Haven – Second Chances | Horse Rescue & Rehabilitation NZ";
 const DEFAULT_DESCRIPTION =
-  "Hawkez Haven is a New Zealand horse rescue and rehabilitation organisation. We rescue, rehabilitate and rehome horses, giving every horse a second chance.";
+  "Hawkez Haven – Second Chances is a welfare-first horse rescue in Ashhurst, Manawatū, NZ. We rescue, rehabilitate and responsibly rehome horses.";
 const AI_KEYWORDS =
   "horse rescue New Zealand, horse rescue organisation NZ, equine rescue New Zealand, horse rehabilitation NZ, rescued horse adoption NZ, adopt a rescued horse in NZ, responsible horse rehoming, equine rehabilitation, horsemanship, horse riding lessons, horse care education, groundwork, Ashhurst, North Island, Manawatu";
 
