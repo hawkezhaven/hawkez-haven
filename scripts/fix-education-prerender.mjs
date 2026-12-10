@@ -50,13 +50,34 @@ try {
 
 
 const mainFaqs = [
-  ["What is Hawkez Haven – Second Chances?", "Hawkez Haven – Second Chances is a New Zealand equine rescue, rehabilitation, education and responsible rehoming organisation. Our approach is welfare-first, giving horses time, care, connection and genuine second chances."],
-  ["Where is Hawkez Haven located?", "Hawkez Haven is based in Ashhurst, North Island, Manawatū, New Zealand. Visits are by appointment."],
-  ["What types of horses does Hawkez Haven help?", "Every horse is considered as an individual. Hawkez Haven works with horses who need rescue, rehabilitation or a carefully considered next chapter, including horses affected by neglect, injury, difficult experiences or the challenges of life after racing."],
-  ["How does adoption work?", "The process begins with learning about the horse and submitting an enquiry. Hawkez Haven considers your experience, setup, goals and the life you can offer, discusses suitability, arranges a visit where appropriate, and formalises an adoption agreement when the match is right."],
-  ["What happens if an adopter can no longer keep the horse?", "The adopter must contact Hawkez Haven rather than selling, giving away or passing the horse on without communication. The horse may be returned to Hawkez Haven or a new home may be considered, provided the proposed home is approved and agrees to the required welfare conditions."],
-  ["How can I volunteer?", "You can learn about current volunteer roles and submit an enquiry through the Volunteer page. Roles can include horse care and husbandry, rehabilitation support, gear and yard care, and session support."],
-  ["How can I support or donate to Hawkez Haven?", "You can support Hawkez Haven through the Support page, including one-off giving and contributions toward needs such as hay, feed, veterinary care, hoof care and equipment."],
+  [
+    "What is Hawkez Haven – Second Chances?",
+    "Hawkez Haven – Second Chances is a New Zealand equine rescue, rehabilitation, education and responsible rehoming organisation. Our approach is welfare-first, giving horses time, care, connection and genuine second chances."
+  ],
+  [
+    "Where is Hawkez Haven located?",
+    "Hawkez Haven is based in Ashhurst, North Island, Manawatū, New Zealand. We work with suitable homes and supporters beyond the local area as well."
+  ],
+  [
+    "What types of horses does Hawkez Haven help?",
+    "Every horse is considered as an individual. Hawkez Haven works with horses who need rescue, rehabilitation or a carefully considered next chapter, including horses affected by neglect, injury, difficult experiences, or the challenges of life after racing. Some horses may be senior, companion-only or have ongoing physical limitations."
+  ],
+  [
+    "How does adoption work?",
+    "The process begins with learning about the horse and submitting an enquiry. Hawkez Haven then considers your experience, setup, goals and the life you can offer, discusses suitability, arranges a visit where appropriate, and formalises an adoption agreement when everyone is confident the match is right."
+  ],
+  [
+    "What happens if an adopter can no longer keep the horse?",
+    "Hawkez Haven's first priority is making sure the horse remains safe. If circumstances change and an adopter can no longer keep their horse, the adopter must contact Hawkez Haven rather than simply selling, giving away or passing the horse on without communication. The adopter can have two options, depending on the circumstances: the horse can be returned to Hawkez Haven for assessment and the next appropriate placement to be considered, or the adopter may be able to help Hawkez Haven find a suitable new home themselves, provided the proposed home is approved and is willing to enter into the same required agreements and welfare conditions. Any new placement must continue to protect the horse's welfare and maintain the information and history needed to safely track its future. The aim is not to prevent an adopter from ever finding another home for their horse. The aim is to prevent a Hawkez Haven horse from disappearing into an unknown chain of homes where nobody knows where it has gone or what has happened to it."
+  ],
+  [
+    "How can I volunteer?",
+    "You can learn about current volunteer roles and submit an enquiry through the Volunteer page. Roles can include horse care and husbandry, rehabilitation support, gear and yard care, and session support."
+  ],
+  [
+    "How can I donate?",
+    "You can support Hawkez Haven through the Support page, which includes options for one-off giving and specific needs such as hay, feed, veterinary care, hoof care and equipment."
+  ]
 ];
 const faqPagePath = resolve("dist", "faq", "index.html");
 try {
