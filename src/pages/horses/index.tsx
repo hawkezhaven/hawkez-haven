@@ -9,6 +9,7 @@ export default function HorsesPage() {
   const rehoming = HORSES.filter(h => h.status === "Future Rehoming Candidate");
   const confirmed = HORSES.filter(h => h.status === "Placement Confirmed");
   const fosterOrLease = HORSES.filter(h => h.status === "Available for Foster or Lease");
+  const availableForLease = HORSES.filter(h => h.status === "Available for Lease");
   const underAssessment = HORSES.filter(h => h.status === "Under Assessment");
 
   return (
@@ -85,6 +86,22 @@ export default function HorsesPage() {
           <p className="text-[#4a4a42] mb-10 max-w-xl">These horses remain part of Hawkez Haven and may be considered for a suitable foster or lease arrangement.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {fosterOrLease.map(horse => (
+              <HorseCard key={horse.id} horse={horse} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Available for Lease */}
+      {availableForLease.length > 0 && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div className="flex items-center gap-3 mb-4">
+            <span className="block h-px w-8 bg-[#b8922a]" />
+            <h2 className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#1a1a18]">Available for Lease</h2>
+          </div>
+          <p className="text-[#4a4a42] mb-10 max-w-xl">Haven is being considered for a suitable 6–12 month lease. She remains owned by Hawkez Haven, and any arrangement will be carefully matched to her needs and agreed in advance.</p>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {availableForLease.map(horse => (
               <HorseCard key={horse.id} horse={horse} />
             ))}
           </div>
@@ -240,7 +257,11 @@ function HorseCard({ horse }: { horse: (typeof HORSES)[0] }) {
       </div>
 
       <div className="p-6 pt-3">
-        {horse.status === "Available for Foster or Lease" ? (
+        {horse.status === "Available for Lease" ? (
+          <Link to="/contact" className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#b8922a] text-white text-xs font-medium rounded-full hover:bg-[#8c6e1e] transition-colors w-full cursor-pointer shadow-sm">
+            Enquire about a lease
+          </Link>
+        ) : horse.status === "Available for Foster or Lease" ? (
           <Link to="/contact" className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#b8922a] text-white text-xs font-medium rounded-full hover:bg-[#8c6e1e] transition-colors w-full cursor-pointer shadow-sm">
             Enquire about Joey
           </Link>
