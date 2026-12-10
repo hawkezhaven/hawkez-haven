@@ -27,21 +27,21 @@ export default function Index() {
             <div className="flex items-center gap-3 text-[#b8922a]">
               <span className="block h-px w-8 bg-[#b8922a]" />
               <span className="text-[0.65rem] tracking-[0.18em] uppercase font-medium">
-                Aotearoa · Equine Rescue &amp; Rehabilitation
+                HAWKEZ HAVEN – SECOND CHANCES · ASHHURST, MANAWATŪ
               </span>
             </div>
 
             <h1 className="mt-6 font-serif text-[#f5f0e8] text-5xl sm:text-6xl md:text-7xl lg:text-[5.5rem] leading-[1.02] text-balance">
-              Where Second Chances<br />
-              <span className="italic text-[#b8922a]">Find Their Stride</span>
+              Horse Rescue &amp;<br />
+              <span className="italic text-[#b8922a]">Rehabilitation in New Zealand</span>
             </h1>
 
             <p className="mt-6 font-serif italic text-2xl md:text-3xl text-[#b8922a]">
-              Connection Before Correction.
+              Where Second Chances Find Their Stride.
             </p>
 
             <p className="mt-6 max-w-xl text-lg text-[#f5f0e8]/80 leading-relaxed">
-              Every horse deserves the chance to heal, trust again and find the home they were always meant to have.
+              Welfare-first rescue, patient rehabilitation and responsible rehoming — giving horses the time, care and safe future they deserve.
             </p>
 
             <div className="mt-10 flex flex-wrap gap-4">
