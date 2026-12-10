@@ -48,6 +48,37 @@ try {
   if (error.code !== "ENOENT") throw error;
 }
 
+
+const mainFaqs = [
+  ["What is Hawkez Haven – Second Chances?", "Hawkez Haven – Second Chances is a New Zealand equine rescue, rehabilitation, education and responsible rehoming organisation. Our approach is welfare-first, giving horses time, care, connection and genuine second chances."],
+  ["Where is Hawkez Haven located?", "Hawkez Haven is based in Ashhurst, North Island, Manawatū, New Zealand. Visits are by appointment."],
+  ["What types of horses does Hawkez Haven help?", "Every horse is considered as an individual. Hawkez Haven works with horses who need rescue, rehabilitation or a carefully considered next chapter, including horses affected by neglect, injury, difficult experiences or the challenges of life after racing."],
+  ["How does adoption work?", "The process begins with learning about the horse and submitting an enquiry. Hawkez Haven considers your experience, setup, goals and the life you can offer, discusses suitability, arranges a visit where appropriate, and formalises an adoption agreement when the match is right."],
+  ["What happens if an adopter can no longer keep the horse?", "The adopter must contact Hawkez Haven rather than selling, giving away or passing the horse on without communication. The horse may be returned to Hawkez Haven or a new home may be considered, provided the proposed home is approved and agrees to the required welfare conditions."],
+  ["How can I volunteer?", "You can learn about current volunteer roles and submit an enquiry through the Volunteer page. Roles can include horse care and husbandry, rehabilitation support, gear and yard care, and session support."],
+  ["How can I support or donate to Hawkez Haven?", "You can support Hawkez Haven through the Support page, including one-off giving and contributions toward needs such as hay, feed, veterinary care, hoof care and equipment."],
+];
+const faqPagePath = resolve("dist", "faq", "index.html");
+try {
+  const html = await readFile(faqPagePath, "utf8");
+  const faqSchema = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: mainFaqs.map(([question, answer]) => ({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text: answer },
+    })),
+  });
+  const scriptTag = `<script id="hawkez-haven-main-faq-schema" type="application/ld+json">${faqSchema}</script>\n</head>`;
+  const updated = html.includes("hawkez-haven-main-faq-schema")
+    ? html.replace(/<script id="hawkez-haven-main-faq-schema"[\s\S]*?<\/script>/i, scriptTag.split("\n")[0])
+    : html.replace("</head>", scriptTag);
+  await writeFile(faqPagePath, updated, "utf8");
+} catch (error) {
+  if (error.code !== "ENOENT") throw error;
+}
+
 const servicePages = {
   "/adoption": {
     name: "Horse Adoption",
