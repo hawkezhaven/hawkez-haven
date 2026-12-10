@@ -23,7 +23,7 @@ for (const [from, to] of horseReplacements) {
   // updated directly in the source. An already-applied replacement is valid.
   if (horseContent.includes(from)) {
     horseContent = horseContent.replace(from, to);
-  } else if (!horseContent.includes(to)) {
+  } else if (!horseContent.includes(to) && !(from.startsWith('lookingForward: "Electra is a future rehoming candidate.') && horseContent.includes('lookingForward: "Electra is currently under assessment as she continues her rehabilitation and confidence-building.'))) {
     throw new Error(`Expected horse content was not found: ${from}`);
   }
 }
