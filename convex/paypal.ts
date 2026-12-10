@@ -71,6 +71,14 @@ export const captureOrder = action({
     if (!args.recipientEmail.includes("@") || !args.purchaserEmail.includes("@")) {
       throw new ConvexError("Please provide valid email addresses for the recipient and purchaser.");
     }
+    const allowedExperiences = [
+      "Jasper & Onyx — Little Minis",
+      "The Horse Pamper Session",
+      "Ground Time — Simply Being with Horses",
+      "Home Education — Learn, Explore & Unwind",
+      "Behind the Rescue",
+    ];
+    if (!allowedExperiences.includes(args.experience)) throw new ConvexError("That experience is not available as a gift certificate.");
     const amount = Number(args.amountNzd);
     if (!Number.isFinite(amount) || amount < 10 || amount > 10000) throw new ConvexError("Invalid gift amount.");
 
