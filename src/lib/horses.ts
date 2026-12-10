@@ -1,4 +1,4 @@
-export type HorseStatus = "Permanent Resident" | "Long-term Lease" | "Future Rehoming Candidate" | "Available for Adoption" | "Placement Confirmed";
+export type HorseStatus = "Permanent Resident" | "Long-term Lease" | "Future Rehoming Candidate" | "Available for Adoption" | "Available for Foster or Lease" | "Under Assessment" | "Placement Confirmed";
 
 export type Horse = {
   id: string;
@@ -659,13 +659,14 @@ Care, Health & Well-being:
   {
     id: "joey",
     name: "Joey",
-    status: "Placement Confirmed",
-    ownershipTags: ["Long-term Lease", "Hawkez Haven's Team"],
+    status: "Available for Foster or Lease",
+    availability: "Foster or long-term lease enquiries welcome",
+    ownershipTags: ["Hawkez Haven's Team"],
         sex: "Gelding",
     breed: "Thoroughbred",
     journeyBegan: "2026",
     tagline: "Legends don't retire quietly.",
-    description: "Our 20yo veteran Thoroughbred gelding and former Horse of the Year showjumper (formerly Rampant), thriving after rehabilitation and preparing for his next chapter with a dedicated home.",
+    description: "Our 20-year-old veteran Thoroughbred gelding and former Horse of the Year showjumper (formerly Rampant), enjoying his next chapter and available for the right foster or long-term lease home.",
     storyTitle: "Joey - The Horse Who Refused to Retire",
     disciplines: [
       "Pleasure Riding",
@@ -678,7 +679,7 @@ Care, Health & Well-being:
     age: "20 years",
     colour: "Dapple Liver Bay",
     image: "/images/joey-story.jpg",
-    lookingForward: "Joey's next chapter is now taking shape. His placement in Huntly is confirmed, and he will head to his dedicated long-term home within the coming month, once we can safely organise and complete the six-hour journey with him.",
+    lookingForward: "Joey is available for the right foster or long-term lease arrangement. He will remain a Hawkez Haven horse, with the rescue retaining his ownership and providing a safety net if his circumstances ever change. We are looking for a kind, knowledgeable home that will value his comfort, experience, and gentle nature.",
     fullStory: `Joey arrived at Hawkez Haven in early 2026 carrying a name that many in the New Zealand equestrian community would recognise.
 
 Previously known as Rampant, Joey lived a life that many horses could only dream of. From his early days on the racetrack to competing in showjumping at Horse of the Year, he made his connections immensely proud. But decades of giving his absolute all had taken a toll on his body.
@@ -703,11 +704,11 @@ Care, Hoof Management & Well-being:
 
 His Next Chapter:
 
-• Confirmed Home: Joey's placement in Huntly is confirmed, and he will go to live with his new family on a long-term lease.
+• Foster or Lease: Joey is available for a suitable foster or long-term lease arrangement.
 
-• Timing: Joey is expected to travel to Huntly within the coming month, once the six-hour journey can be safely organised and completed for him.
+• Hawkez Haven Ownership: Joey remains a Hawkez Haven horse; this is not an outright sale or permanent transfer.
 
-• Lifelong Safety Net: Hawkez Haven remains his safety net, with his long-term care arrangement supported by the rescue.`
+• Lifelong Safety Net: If his circumstances change, Hawkez Haven will remain his safety net.`
   },
   {
     id: "poppy",
@@ -991,12 +992,12 @@ Care, Health & Well-being:
   {
     id: "kohan",
     name: "Kohan",
-    status: "Future Rehoming Candidate",
+    status: "Under Assessment",
     sex: "Gelding",
     breed: "Thoroughbred",
     journeyBegan: "2025",
-    tagline: "Not today.",
-    description: "Curious, intelligent, and spirited. A resilient Thoroughbred warrior who fought through a life-threatening infection.",
+    tagline: "Not today. One step at a time.",
+    description: "Curious, intelligent, and spirited. A resilient Thoroughbred warrior whose leg and comfort are being carefully monitored as he returns to ridden work.",
     storyTitle: "Kohan - The Horse Who Refused to Give Up",
     disciplines: [
       "Pleasure Riding",
@@ -1009,7 +1010,7 @@ Care, Health & Well-being:
     age: "7 years",
     colour: "Golden Bay",
     image: "/images/kohan.jpg",
-    lookingForward: "Kohan is a future rehoming candidate seeking an experienced, active equestrian partner who appreciates his drive, intelligence, and warrior spirit.",
+    lookingForward: "Kohan is not currently available for rehoming. We are taking the time to see how his leg responds over the coming months as he gradually returns to ridden work and activity. His comfort, soundness, and long-term wellbeing will guide any future decisions. If his leg struggles again, he will remain safely at Hawkez Haven. There is no deadline and no pressure to find him another home.",
     fullStory: `Kohan arrived at Hawkez Haven straight off the racetrack.
 
 At just seven years old, he was a young Thoroughbred who needed schooling, manners, and someone to teach him that life didn't always have to happen at one hundred miles an hour.
@@ -1132,7 +1133,7 @@ Never underestimate a Thoroughbred with a high-intensity mind, enormous determin
 
 Care, Health & Well-being:
 
-• Leg & Soundness: Cellulitis injury fully recovered and sound; benefits from active turnout and regular exercise.
+• Leg & Soundness: His previous cellulitis injury means his leg and soundness are being monitored carefully as he returns to ridden work and activity. His workload and future plans will depend on how he responds.
 
 • Hoof Management: Front feet managed bare and healthy with balanced trimming and mineral support.
 
