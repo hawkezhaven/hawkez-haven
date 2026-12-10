@@ -8,6 +8,8 @@ export default function HorsesPage() {
   const available = HORSES.filter(h => h.status === "Available for Adoption");
   const rehoming = HORSES.filter(h => h.status === "Future Rehoming Candidate");
   const confirmed = HORSES.filter(h => h.status === "Placement Confirmed");
+  const fosterOrLease = HORSES.filter(h => h.status === "Available for Foster or Lease");
+  const underAssessment = HORSES.filter(h => h.status === "Under Assessment");
 
   return (
     <div className="bg-[#f5f0e8]">
@@ -72,6 +74,40 @@ export default function HorsesPage() {
           </div>
         </div>
       </section>
+
+      {/* Available for Foster or Lease */}
+      {fosterOrLease.length > 0 && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+          <div className="flex items-center gap-3 mb-10">
+            <span className="block h-px w-8 bg-[#b8922a]" />
+            <h2 className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#1a1a18]">Available for Foster or Lease</h2>
+          </div>
+          <p className="text-[#4a4a42] mb-10 max-w-xl">These horses remain part of Hawkez Haven and may be considered for a suitable foster or lease arrangement.</p>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {fosterOrLease.map(horse => (
+              <HorseCard key={horse.id} horse={horse} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Under Assessment */}
+      {underAssessment.length > 0 && (
+        <section className="bg-[#ede5d4] py-20">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-center gap-3 mb-4">
+              <span className="block h-px w-8 bg-[#b8922a]" />
+              <h2 className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#1a1a18]">Under Assessment</h2>
+            </div>
+            <p className="text-[#4a4a42] mb-10 max-w-xl">These horses are having their wellbeing and future needs carefully assessed. They are not currently available for rehoming.</p>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {underAssessment.map(horse => (
+                <HorseCard key={horse.id} horse={horse} />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Placement Confirmed */}
       {confirmed.length > 0 && (
@@ -204,7 +240,11 @@ function HorseCard({ horse }: { horse: (typeof HORSES)[0] }) {
       </div>
 
       <div className="p-6 pt-3">
-        {horse.status === "Future Rehoming Candidate" ? (
+        {horse.status === "Available for Foster or Lease" ? (
+          <Link to="/contact" className="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#b8922a] text-white text-xs font-medium rounded-full hover:bg-[#8c6e1e] transition-colors w-full cursor-pointer shadow-sm">
+            Enquire about Joey
+          </Link>
+        ) : horse.status === "Future Rehoming Candidate" ? (
           <Link
             to="/support"
             onClick={() => trackEvent("horse_support_click", { horse_name: horse.name, horse_id: horse.id })}
