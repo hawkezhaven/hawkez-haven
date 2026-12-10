@@ -37,11 +37,11 @@ const EXPERIENCES: Experience[] = [
     duration: "1 hour",
     price: "",
     priceNote: "",
-    priceLines: ["Children aged 15 and under — $50 per 1-hour lesson", "Ages 16 and over — $70 per 1-hour lesson"],
+    priceLines: ["All riders — $50 per 1-hour lesson", "Children aged 5–7 — optional donation; give what you can. Every contribution goes towards caring for horses in need."],
     maxPeople: "Private (1 rider per lesson)",
     level: "Beginners welcome (all ages)",
     available: true,
-    desc: "Private, progressive horsemanship and riding lessons focused on building confident, capable horse people. Lessons include safe handling, grooming, tacking up, groundwork, horse behaviour and ridden skills tailored to the rider's experience and the horse's needs. Horse allocation is based on the rider's experience and each horse's suitability at the time. No particular horse is guaranteed. All lessons are booked in advance.",
+    desc: "Private, progressive horsemanship and riding lessons focused on building confident, capable horse people. Lessons are $50 for all riders, with children aged 5–7 welcome for an optional donation of whatever their family can give. Every contribution helps care for horses in need at Hawkez Haven. Lessons include safe handling, grooming, tacking up, groundwork, horse behaviour and ridden skills tailored to the rider's experience and the horse's needs. Horse allocation is based on the rider's experience and each horse's suitability at the time. No particular horse is guaranteed. All lessons are booked in advance.",
     learn: ["Safe handling, grooming and horse care", "Tacking up and preparation", "Groundwork and communication before riding", "Balance, position, feel and ridden skills", "Reading your horse and adapting to their responses"],
   },
   {
