@@ -16,7 +16,8 @@ export default function HorseDetailPage() {
   const others = HORSES.filter(h => h.id !== horse.id).slice(0, 3);
   const beforeAfter = BEFORE_AFTER[horse.id];
   const isRehomable = horse.status === "Future Rehoming Candidate" || horse.status === "Available for Adoption";
-  const keepsHawkezHavenOwnership = horse.status === "Permanent Resident" || horse.status === "Long-term Lease" || !!horse.ownershipTags?.length;
+  const isFosterOrLease = horse.status === "Available for Foster or Lease";
+  const keepsHawkezHavenOwnership = horse.status === "Permanent Resident" || horse.status === "Long-term Lease" || isFosterOrLease || !!horse.ownershipTags?.length;
 
   const schemaData = {
     "@context": "https://schema.org",
@@ -88,6 +89,10 @@ export default function HorseDetailPage() {
               {isRehomable ? (
                 <Link to="/enquire/adoption" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
                   Enquire about {horse.name} <ArrowRight size={16} />
+                </Link>
+              ) : isFosterOrLease ? (
+                <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+                  Enquire about fostering or leasing {horse.name} <ArrowRight size={16} />
                 </Link>
               ) : keepsHawkezHavenOwnership ? (
                 <>
@@ -196,6 +201,10 @@ export default function HorseDetailPage() {
             {isRehomable ? (
               <Link to="/enquire/adoption" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
                 Enquire about adoption <ArrowRight size={16} />
+              </Link>
+            ) : isFosterOrLease ? (
+              <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+                Enquire about fostering or leasing {horse.name} <ArrowRight size={16} />
               </Link>
             ) : keepsHawkezHavenOwnership ? (
               <Link to="/sponsorship" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
