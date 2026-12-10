@@ -134,10 +134,20 @@ export default function SEO() {
       email: "hawkezhaven@gmail.com",
       address: { "@type": "PostalAddress", addressLocality: "Ashhurst", addressRegion: "Manawatū-Whanganui", addressCountry: "NZ" },
       sameAs: ["https://www.wikidata.org/wiki/Q141190304", "https://www.facebook.com/HawkezHaven"],
+      founder: { "@id": `${SITE}/#heather-hawker` },
       knowsAbout: ["Horse Rescue", "Equine Rehabilitation", "Off-The-Track Thoroughbred Retraining", "Horsemanship Lessons", "Horse Welfare"],
     };
 
     setStructuredData("hawkez-haven-organisation-schema", organisationSchema);
+    setStructuredData("hawkez-haven-founder-schema", {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": `${SITE}/#heather-hawker`,
+      name: "Heather Hawker",
+      jobTitle: "Founder",
+      description: "Founder of Hawkez Haven – Second Chances, a New Zealand equine rescue, rehabilitation and responsible rehoming organisation.",
+      worksFor: { "@id": `${SITE}/#organisation` },
+    });
     setStructuredData("hawkez-haven-website-schema", { "@context": "https://schema.org", "@type": "WebSite", name: "Hawkez Haven", url: SITE, inLanguage: "en-NZ", description: DEFAULT_DESCRIPTION, keywords: AI_KEYWORDS, publisher: { "@id": `${SITE}/#organisation` } });
     setStructuredData("hawkez-haven-page-schema", { "@context": "https://schema.org", "@type": "WebPage", name: meta.title, url: canonical, description: meta.description, inLanguage: "en-NZ", isPartOf: { "@type": "WebSite", name: "Hawkez Haven", url: SITE }, about: { "@id": `${SITE}/#organisation` }, keywords: AI_KEYWORDS });
 
