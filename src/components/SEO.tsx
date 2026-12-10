@@ -94,7 +94,8 @@ const MAIN_FAQS = [
   ["How can I volunteer?", "You can learn about current volunteer roles and submit an enquiry through the Volunteer page. Roles can include horse care and husbandry, rehabilitation support, gear and yard care, and session support."],
   ["How can I support or donate to Hawkez Haven?", "You can support Hawkez Haven through the Support page, including one-off giving and contributions toward needs such as hay, feed, veterinary care, hoof care and equipment."],
 ] as const;
-\nexport default function SEO() {
+
+export default function SEO() {
   const { pathname } = useLocation();
 
   useEffect(() => {
