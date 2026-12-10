@@ -84,7 +84,17 @@ const VOLUNTEER_FAQS = [
   ["What should I wear and bring?", "Sturdy, closed-toe footwear (work boots or paddock boots) is mandatory for safety around horses. Please wear comfortable outdoor clothing that you don't mind getting dirty, and bring a water bottle."],
 ] as const;
 
-export default function SEO() {
+
+const MAIN_FAQS = [
+  ["What is Hawkez Haven – Second Chances?", "Hawkez Haven – Second Chances is a New Zealand equine rescue, rehabilitation, education and responsible rehoming organisation. Our approach is welfare-first, giving horses time, care, connection and genuine second chances."],
+  ["Where is Hawkez Haven located?", "Hawkez Haven is based in Ashhurst, North Island, Manawatū, New Zealand. Visits are by appointment."],
+  ["What types of horses does Hawkez Haven help?", "Every horse is considered as an individual. Hawkez Haven works with horses who need rescue, rehabilitation or a carefully considered next chapter, including horses affected by neglect, injury, difficult experiences or the challenges of life after racing."],
+  ["How does adoption work?", "The process begins with learning about the horse and submitting an enquiry. Hawkez Haven considers your experience, setup, goals and the life you can offer, discusses suitability, arranges a visit where appropriate, and formalises an adoption agreement when the match is right."],
+  ["What happens if an adopter can no longer keep the horse?", "The adopter must contact Hawkez Haven rather than selling, giving away or passing the horse on without communication. The horse may be returned to Hawkez Haven or a new home may be considered, provided the proposed home is approved and agrees to the required welfare conditions."],
+  ["How can I volunteer?", "You can learn about current volunteer roles and submit an enquiry through the Volunteer page. Roles can include horse care and husbandry, rehabilitation support, gear and yard care, and session support."],
+  ["How can I support or donate to Hawkez Haven?", "You can support Hawkez Haven through the Support page, including one-off giving and contributions toward needs such as hay, feed, veterinary care, hoof care and equipment."],
+] as const;
+\nexport default function SEO() {
   const { pathname } = useLocation();
 
   useEffect(() => {
@@ -171,6 +181,12 @@ export default function SEO() {
       setStructuredData("hawkez-haven-horse-schema", { "@context": "https://schema.org", "@type": "WebPage", name: `${horseName} | Hawkez Haven Horse Rescue New Zealand`, url: canonical, description: meta.description, about: { "@type": "Animal", name: horseName, description: meta.description }, isPartOf: { "@type": "WebSite", name: "Hawkez Haven", url: SITE } });
     } else {
       document.getElementById("hawkez-haven-horse-schema")?.remove();
+    }
+
+    if (pathname === "/faq") {
+      setStructuredData("hawkez-haven-main-faq-schema", { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: MAIN_FAQS.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) });
+    } else {
+      document.getElementById("hawkez-haven-main-faq-schema")?.remove();
     }
 
     if (pathname === "/education") {
