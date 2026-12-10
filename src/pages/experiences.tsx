@@ -25,7 +25,6 @@ const EXPERIENCE_OPTIONS: string[] = [
   "The Horse Pamper Session",
   "Ground Time — Simply Being with Horses",
   "Home Education — Learn, Explore & Unwind",
-  "Home Education — Learn, Explore & Unwind",
   "Behind the Rescue",
 ];
 
@@ -106,9 +105,9 @@ const EXPERIENCES: Experience[] = [
     price: "Optional donation at the gate",
     priceNote: "",
     maxPeople: "One family per booking — siblings welcome",
-    level: "Home-educated children; activities follow horse welfare and the rescue’s needs on the day",
+    level: "Available during school terms and school holidays; activities follow horse welfare and the rescue’s needs on the day",
     available: true,
-    desc: "A practical, welcoming learning visit where children discover more about horses and the responsibilities involved in caring for them. The two-hour session may include horse behaviour and body language, safe handling, grooming, nutrition, daily care, welfare and the work involved in rescue and rehabilitation. Each booking is for one family only, whether one child or several siblings, so the session can be shaped around their ages, interests and learning goals. Families can choose to add an extra hour at the end for a relaxed, supervised wind-down, with time to potter around and enjoy seeing other animals on the property, such as rabbits, guinea pigs and birds, and lambs if we have them here at the time. Every visit is different, because the horses always come first. What the children get to do on the day will depend on how the horses are feeling and what is happening at the rescue — there may be rehabilitation work, injuries needing attention, horses requiring quiet time, or simply a calm day where things run smoothly. We will shape the activities around the horses’ needs, welfare and comfort on the day, so the planned experience may change. Other animals and access to them are also subject to their wellbeing, routines and safety. All visits are booked and confirmed in advance.",
+    desc: "Available during school terms and school holidays, this is a practical, welcoming learning visit where children discover more about horses and the responsibilities involved in caring for them. The two-hour session may include horse behaviour and body language, safe handling, grooming, nutrition, daily care, welfare and the work involved in rescue and rehabilitation. Each booking is for one family only, whether one child or several siblings, so the session can be shaped around their ages, interests and learning goals. Families can choose to add an extra hour at the end for a relaxed, supervised wind-down, with time to potter around and enjoy seeing other animals on the property, such as rabbits, guinea pigs and birds, and lambs if we have them here at the time. Every visit is different, because the horses always come first. What the children get to do on the day will depend on how the horses are feeling and what is happening at the rescue — there may be rehabilitation work, injuries needing attention, horses requiring quiet time, or simply a calm day where things run smoothly. We will shape the activities around the horses’ needs, welfare and comfort on the day, so the planned experience may change. Other animals and access to them are also subject to their wellbeing, routines and safety. All visits are booked and confirmed in advance.",
     learn: ["Horse behaviour, body language and safe interaction", "Grooming, nutrition and everyday horse care", "Understanding welfare and the needs of rescue horses", "How rehabilitation and responsible rehoming work", "Optional relaxed time to see other animals and wind down"],
   },
   {
