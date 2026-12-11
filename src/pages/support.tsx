@@ -71,6 +71,26 @@ export default function SupportPage() {
         </div>
       </section>
 
+      {/* ── Givealittle fundraiser ───────────────────────── */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="bg-[#1a1a18] rounded-3xl p-8 md:p-12 text-center text-[#f5f0e8]">
+          <div className="flex items-center justify-center gap-3 text-[#b8922a]">
+            <span className="block h-px w-8 bg-[#b8922a]" />
+            <span className="text-[0.65rem] tracking-[0.18em] uppercase font-medium">Givealittle Fundraiser</span>
+            <span className="block h-px w-8 bg-[#b8922a]" />
+          </div>
+          <h2 className="mt-6 font-serif text-3xl md:text-4xl">Help feed and care for 13 rescue horses this summer.</h2>
+          <p className="mt-4 text-[#f5f0e8]/70 max-w-2xl mx-auto leading-relaxed">
+            Help feed and care for 13 rescue horses this summer — $3,000 target, $1,900 straight to vet bills, running to 28 February 2027.
+          </p>
+          <div className="mt-8 flex flex-wrap justify-center gap-4">
+            <a href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+              Donate via Givealittle <ArrowRight size={16} />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {SHOP_SECTIONS.map(section => (
         <section key={section.id} id={section.id} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-b border-[#ddd4be]">
           <div className="mb-10">
@@ -136,6 +156,9 @@ export default function SupportPage() {
           <Link to="/sponsorship" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
             Sponsor a Horse <ArrowRight size={16} />
           </Link>
+          <a href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+            Donate via Givealittle <ArrowRight size={16} />
+          </a>
           <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">
             Get in Touch <ArrowRight size={16} />
           </Link>
