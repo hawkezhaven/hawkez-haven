@@ -57,6 +57,14 @@ export default function Index() {
               >
                 Support Hawkez Haven
               </Link>
+              <a
+                href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-7 py-3 border border-[#b8922a] text-[#b8922a] text-sm font-medium rounded-full hover:bg-[#b8922a]/10 transition-colors cursor-pointer"
+              >
+                Donate via Givealittle — Help feed and care for 13 rescue horses this summer
+              </a>
             </div>
           </div>
         </div>
