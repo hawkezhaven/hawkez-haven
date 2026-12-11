@@ -136,6 +136,14 @@ export default function SupportPage() {
           <Link to="/sponsorship" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
             Sponsor a Horse <ArrowRight size={16} />
           </Link>
+          <a
+            href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-7 py-3 border border-[#b8922a] text-[#8c6e1e] text-sm font-medium rounded-full hover:bg-[#b8922a]/10 transition-colors cursor-pointer"
+          >
+            Donate via Givealittle — Help feed and care for 13 rescue horses this summer
+          </a>
           <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">
             Get in Touch <ArrowRight size={16} />
           </Link>
