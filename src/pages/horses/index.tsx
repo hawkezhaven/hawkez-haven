@@ -99,7 +99,7 @@ export default function HorsesPage() {
             <span className="block h-px w-8 bg-[#b8922a]" />
             <h2 className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#1a1a18]">Available for Lease</h2>
           </div>
-          <p className="text-[#4a4a42] mb-10 max-w-xl">Haven is being considered for a suitable 6–12 month lease. She remains owned by Hawkez Haven, and any arrangement will be carefully matched to her needs and agreed in advance.</p>
+          <p className="text-[#4a4a42] mb-10 max-w-xl">Haven is available for a suitable 6–12 month lease. An extension may be considered depending on the leasee’s circumstances and suitability, Haven’s wellbeing, and mutual agreement. Haven remains owned by Hawkez Haven.</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {availableForLease.map(horse => (
               <HorseCard key={horse.id} horse={horse} />
