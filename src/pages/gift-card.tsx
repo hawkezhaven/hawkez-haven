@@ -32,6 +32,7 @@ declare global {
         onApprove: (data: { orderID: string }) => Promise<void>;
         onError: (error: unknown) => void;
       }) => { render: (target: HTMLElement) => Promise<void> };
+    };
   }
 }
 
