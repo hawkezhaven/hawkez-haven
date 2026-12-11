@@ -101,6 +101,7 @@ const EXPERIENCES: Experience[] = [
     id: "home-education",
     title: "Home Education — Learn, Explore & Unwind",
     subtitle: "A hands-on learning experience for one family at a time",
+    image: "/images/home-education-experience.jpg",
     duration: "2 hours, with an optional extra hour",
     price: "Optional donation at the gate",
     priceNote: "",
