@@ -32,7 +32,6 @@ export default function Footer() {
               <p className="text-[0.6rem] tracking-widest uppercase text-[#f5f0e8]/50">Facebook</p>
               <div className="mt-2 flex flex-col gap-1.5">
                 <a href="https://www.facebook.com/profile.php?id=61591877430343" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("facebook_click", { location: "footer", destination: "hawkez_haven" })} className="hover:text-[#b8922a] transition-colors">Hawkez Haven – Second Chances</a>
-                <a href="https://www.facebook.com/HORSENCO/" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("facebook_click", { location: "footer", destination: "horsenco" })} className="hover:text-[#b8922a] transition-colors text-xs text-[#f5f0e8]/60">HORSENCO Community</a>
               </div>
             </li>
             <li>
