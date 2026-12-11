@@ -55,9 +55,6 @@ export default function ContactPage() {
               <a href="https://www.facebook.com/profile.php?id=61591877430343" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
                 Hawkez Haven – Second Chances
               </a>
-              <a href="https://www.facebook.com/HORSENCO/" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
-                HORSENCO — Heather's Horse Journey
-              </a>
             </div>
           </div>
 
