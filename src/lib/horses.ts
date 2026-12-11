@@ -97,12 +97,12 @@ Care, Health & Well-being:
     id: "haven",
     name: "Haven",
     status: "Available for Lease",
-    availability: "6–12 month lease • Hawkez Haven retains ownership",
+    availability: "6–12 month lease • Extension may be considered by agreement",
     sex: "Mare",
     breed: "Thoroughbred",
     journeyBegan: "2026",
     tagline: "Sweet, trustworthy, and endlessly kind.",
-    description: "A gentle, trustworthy Thoroughbred mare being considered for a suitable 6–12 month lease home. She remains a Hawkez Haven horse.",
+    description: "A gentle, trustworthy Thoroughbred mare available for a suitable 6–12 month lease, with the possibility of an extension by mutual agreement. She remains a Hawkez Haven horse.",
     storyTitle: "Haven - The Horse Who Found Her Place",
     disciplines: [
       "Confidence Building",
@@ -115,7 +115,7 @@ Care, Health & Well-being:
     age: "13 years",
     colour: "Dark Bay",
     image: "/images/haven.jpg",
-    lookingForward: "Haven is being considered for a suitable 6–12 month lease. She will remain owned by Hawkez Haven, with any arrangement carefully matched to her needs and reviewed by agreement. Her longer-term place with us will be considered as we explore securing additional land, and she will always have the security of returning to Hawkez Haven when the lease ends or if circumstances change.",
+    lookingForward: "Haven is available for a suitable lease of 6–12 months. An extension may be considered at the end of the agreed term, depending on the leasee’s circumstances and suitability, Haven’s wellbeing, and mutual agreement. She remains owned by Hawkez Haven throughout the lease, with the security of returning to us when the lease ends or if circumstances change.",
     fullStory: `Not all horses that arrive at Hawkez Haven have been neglected or mistreated.
 
 Some simply find themselves in the wrong hands, misunderstood, or placed in homes that are not equipped to understand who they truly are.
