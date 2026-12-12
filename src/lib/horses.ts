@@ -214,7 +214,7 @@ Today, Kahu is a gentle, loyal horse with an athletic side and plenty of potenti
     sex: "Gelding",
     breed: "Thoroughbred",
     journeyBegan: "2026",
-    tagline: "Not bossy. Just misunderstood.",
+    tagline: "A big personality who learned the value of clear boundaries.",
     description: "A striking 17hh gentle giant who loves quiet road rides, partnership, and clear, compassionate boundaries.",
     storyTitle: "Ritz - The Gentle Giant",
     disciplines: [
@@ -229,13 +229,13 @@ Today, Kahu is a gentle, loyal horse with an athletic side and plenty of potenti
     colour: "Plain Bay",
     image: "/images/ritz.jpg",
     lookingForward: "Ritz is continuing his rehabilitation and education. His future placement will be matched to an intermediate handler who understands sensitive Thoroughbreds.",
-    fullStory: `At 17hh, Ritz is hard to miss. Before arriving at Hawkez Haven, he had found himself in a partnership that wasn't the right fit. He was described as difficult, but we found a sensitive, intelligent Thoroughbred who needed clear boundaries and a confident person he could trust.
+    fullStory: `At 17hh, Ritz is hard to miss. He came to Hawkez Haven after his previous owners, who loved him dearly and treated him like a king, found themselves facing behaviours they had not been properly prepared for. The circumstances surrounding his sale were not as represented, and they were left managing a very big horse with some challenging habits.
 
-With patient, consistent handling, Ritz began to relax and show his softer side. He enjoys quiet one-on-one road rides and trail adventures, and is less suited to repetitive arena schooling.
+Ritz had learned to put himself in charge around the people handling him. At his size, that can quickly become unsafe. With calm, firm handling, clear boundaries and consistency, he began to understand that he did not need to manage the humans around him — he could trust them to lead.
 
-Ritz is continuing his education and is a future rehoming candidate. His eventual home will need an intermediate, calm and confident handler who understands sensitive Thoroughbreds and values connection before correction.
+Ritz responds best to confident, fair handling. He enjoys quiet one-on-one road rides and trail adventures, and is less suited to repetitive arena schooling. His future home will need an experienced, calm and confident handler who understands that horses need clear boundaries as well as kindness, and should feel safe with the person setting those boundaries.
 
-**Care & management:** Benefits from varied work, clear and kind boundaries, regular farrier and dental care, and suitable paddock turnout.`
+**Care & management:** Benefits from consistent handling, clear and kind boundaries, regular farrier and dental care, and suitable paddock turnout.`
   },
   {
     id: "joey",
@@ -246,28 +246,31 @@ Ritz is continuing his education and is a future rehoming candidate. His eventua
         sex: "Gelding",
     breed: "Thoroughbred",
     journeyBegan: "2026",
-    tagline: "Legends don't retire quietly.",
-    description: "Our 20-year-old veteran Thoroughbred gelding and former Horse of the Year showjumper (formerly Rampant), enjoying his next chapter and available for the right foster or long-term lease home.",
-    storyTitle: "Joey - The Horse Who Refused to Retire",
+    tagline: "A champion who's earned the quieter things in life.",
+    description: "Our 20-year-old veteran Thoroughbred and former Horse of the Year showjumper, now enjoying semi-retirement and available for the right foster or long-term lease home."
+    storyTitle: "Joey - Retirement on His Own Terms",
     disciplines: [
       "Pleasure Riding",
-      "Groundwork",
       "Companionship",
       "Light Hacking"
     ],
-    riderLevel: "Confident Beginner to Experienced Home (Companionship & Light Duties)",
+    riderLevel: "Suitable light rider (quiet strolls and light duties only; no groundwork or retraining).",
     height: "16.1hh - 16.2hh",
     age: "20 years",
     colour: "Dapple Liver Bay",
     image: "/images/joey-story.jpg",
     lookingForward: "Joey is available for the right foster or long-term lease arrangement. He will remain a Hawkez Haven horse, with the rescue retaining his ownership and providing a safety net if his circumstances ever change. We are looking for a kind, knowledgeable home that will value his comfort, experience, and gentle nature.",
-    fullStory: `Joey, formerly known as Rampant, is a 20-year-old Thoroughbred with an impressive history that includes racing and showjumping at Horse of the Year. Years of work have taken a toll on his feet, and when he arrived he was uncomfortable even walking across the paddock.
+    fullStory: `Joey, formerly known as Rampant, is a 20-year-old Thoroughbred whose impressive history includes racing and showjumping at Horse of the Year. He's given plenty over the years, and now it's his turn to enjoy the quieter things in life.
 
-With attentive farrier care, hoof support and careful management, Joey's comfort improved and his playful personality returned. He now enjoys light activity, quiet hacks, groundwork and companionship.
+Joey is not looking for a new career, more schooling or another round of groundwork. That chapter is closed. He's ready for light duties, gentle outings and the occasional stroll with a friend.
 
-Joey is available for the right foster or long-term lease home. He remains a Hawkez Haven horse and will always have the security of returning to us if circumstances change.
+Picture a quiet ride with a suitable light rider, taking in the scenery, enjoying the fresh air and each other's company. No pressure, no expectations and nowhere in particular to be. Just two best mates enjoying the moment.
 
-**Care & management:** Needs regular, attentive farrier care and ongoing mineral support. He can benefit from hoof boots or pads on hard or stony ground and requires careful grazing management due to sensitivity to lush, high-sugar grass. He is not suited to jumping, competition or intense schooling.`
+Joey's previous history includes abandonment and very poor hoof care. The effects of that history are something we continue to manage, with his comfort and quality of life remaining our priority. He is comfortable enjoying the longer grass, and we have been careful to monitor what works best for him.
+
+Joey is available for the right foster or long-term lease home only. He is not available for adoption and will always remain a Hawkez Haven horse, with the security of returning to us if circumstances change.
+
+**Care & management:** Needs regular, attentive farrier care and ongoing support to maintain his comfort. He is suited to light activity only, with no groundwork, retraining, jumping, competition or intense schooling.`
   },
   {
     id: "poppy",
