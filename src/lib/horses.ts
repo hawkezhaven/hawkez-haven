@@ -247,7 +247,7 @@ Ritz responds best to confident, fair handling. He enjoys quiet one-on-one road 
     breed: "Thoroughbred",
     journeyBegan: "2026",
     tagline: "A champion who's earned the quieter things in life.",
-    description: "Our 20-year-old veteran Thoroughbred and former Horse of the Year showjumper, now enjoying semi-retirement and available for the right foster or long-term lease home."
+    description: "Our 20-year-old veteran Thoroughbred and former Horse of the Year showjumper, now enjoying semi-retirement and available for the right foster or long-term lease home.",
     storyTitle: "Joey - Retirement on His Own Terms",
     disciplines: [
       "Pleasure Riding",
