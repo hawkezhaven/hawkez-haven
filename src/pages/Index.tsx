@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Heart, Sprout, GraduationCap, HandHeart, ArrowUpRight, Quote } from "lucide-react";
 import { HORSES } from "@/lib/horses";
 
+const GIVEALITTLE_URL = "https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue";
+
 const PREVIEW_HORSES = HORSES.slice(0, 4);
 const SPONSOR_HORSES = HORSES.filter(h => h.status === "Permanent Resident" || h.ownershipTags?.includes("Long-term Lease")).slice(0, 4);
 
@@ -22,7 +24,7 @@ export default function Index() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#1a1a18] via-[#1a1a18]/60 to-[#1a1a18]/10" />
         <div className="absolute inset-0 bg-gradient-to-r from-[#1a1a18]/60 via-transparent to-transparent" />
 
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-40 md:pb-28 md:pt-48 w-full">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-60 pt-40 md:pb-28 md:pt-48 w-full">
           <div className="max-w-3xl">
             <div className="flex items-center gap-3 text-[#b8922a]">
               <span className="block h-px w-8 bg-[#b8922a]" />
@@ -58,7 +60,7 @@ export default function Index() {
                 Support Hawkez Haven
               </Link>
               <a
-                href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue"
+                href={GIVEALITTLE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer"
