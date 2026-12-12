@@ -3,6 +3,8 @@ import { ArrowRight } from "lucide-react";
 import PayPalButton from "@/components/PayPalButton.tsx";
 import PayPalOrderButton from "@/components/PayPalOrderButton.tsx";
 
+const GIVEALITTLE_URL = "https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue";
+
 const SHOP_SECTIONS = [
   {
     id: "feed",
@@ -84,7 +86,7 @@ export default function SupportPage() {
             Help feed and care for 13 rescue horses this summer — $3,000 target, $1,900 straight to vet bills, running to 28 February 2027.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <a href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+            <a href={GIVEALITTLE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
               Donate via Givealittle <ArrowRight size={16} />
             </a>
           </div>
@@ -156,7 +158,7 @@ export default function SupportPage() {
           <Link to="/sponsorship" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
             Sponsor a Horse <ArrowRight size={16} />
           </Link>
-          <a href="https://givealittle.co.nz/cause/help-hawkez-haven-feed-and-care-for-13-rescue" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
+          <a href={GIVEALITTLE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
             Donate via Givealittle <ArrowRight size={16} />
           </a>
           <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">
