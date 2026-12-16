@@ -66,7 +66,7 @@ export default function GiftCardPage() {
   const [flipped, setFlipped] = useState(false);
 
   const selectedAmount = custom.trim() ? Number(custom) : amount;
-  const validAmount = Number.isFinite(selectedAmount) && selectedAmount >= 10 && selectedAmount <= 10000;
+  const validAmount = Number.isFinite(selectedAmount) && selectedAmount >= 1 && selectedAmount <= 10000;
 
   giftRef.current = {
     amount: selectedAmount,
@@ -222,9 +222,9 @@ export default function GiftCardPage() {
                 <label className="block text-xs font-medium mb-2">Your gift amount (NZD) *</label>
                 <div className="flex gap-2 flex-wrap">
                   {PRESET_AMOUNTS.map(a => <button key={a} type="button" onClick={() => { setCustom(""); setAmount(a); }} className={`px-3 py-2 rounded-full border text-sm ${a === amount && !custom ? "bg-[#b8922a] text-white border-transparent" : "bg-white border-[#dcd6c4]"}`}>${a}</button>)}
-                  <input aria-label="Custom gift amount in NZD" inputMode="decimal" type="number" min="10" max="10000" step="0.01" value={custom} onChange={e => setCustom(e.target.value)} placeholder="Other $" className="px-3 py-2 border border-[#dcd6c4] rounded-full w-28 text-sm" />
+                  <input aria-label="Custom gift amount in NZD" inputMode="decimal" type="number" min="1" max="10000" step="0.01" value={custom} onChange={e => setCustom(e.target.value)} placeholder="Other $" className="px-3 py-2 border border-[#dcd6c4] rounded-full w-28 text-sm" />
                 </div>
-                {!validAmount && <p className="mt-2 text-xs text-red-700">Please enter an amount between $10 and $10,000.</p>}
+                {!validAmount && <p className="mt-2 text-xs text-red-700">Please enter an amount between $1 and $10,000.</p>}
               </div>
               <div className="border-t border-[#eee7d8] pt-4 space-y-3">
                 <h3 className="text-sm font-semibold">Who is this gift for?</h3>
