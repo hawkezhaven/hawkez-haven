@@ -38,8 +38,8 @@ export const createOrder = action({
   args: { amountNzd: v.string(), itemName: v.string() },
   handler: async (_ctx, args): Promise<string> => {
     const amount = Number(args.amountNzd);
-    if (!Number.isFinite(amount) || amount < 10 || amount > 10000) {
-      throw new ConvexError("Please enter a gift amount between $10 and $10,000 NZD.");
+    if (!Number.isFinite(amount) || amount < 1 || amount > 10000) {
+      throw new ConvexError("Please enter a gift amount between $1 and $10,000 NZD.");
     }
     const token = await getAccessToken();
     const res = await fetch(`${PAYPAL_API_BASE}/v2/checkout/orders`, {
@@ -80,7 +80,7 @@ export const captureOrder = action({
     ];
     if (!allowedExperiences.includes(args.experience)) throw new ConvexError("That experience is not available as a gift certificate.");
     const amount = Number(args.amountNzd);
-    if (!Number.isFinite(amount) || amount < 10 || amount > 10000) throw new ConvexError("Invalid gift amount.");
+    if (!Number.isFinite(amount) || amount < 1 || amount > 10000) throw new ConvexError("Gift amount must be between $1 and $10,000 NZD.");
 
     const token = await getAccessToken();
     const res = await fetch(`${PAYPAL_API_BASE}/v2/checkout/orders/${encodeURIComponent(args.orderId)}/capture`, {
