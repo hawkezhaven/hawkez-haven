@@ -26,6 +26,7 @@ import PrivacyPage from "./pages/privacy.tsx";
 import TermsPage from "./pages/terms.tsx";
 import EnquiryPage from "./pages/enquire/EnquiryPage.tsx";
 import FAQPage from "./pages/faq.tsx";
+import HallOfRespectPage from "./pages/hall-of-respect.tsx";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -47,6 +48,7 @@ export default function App() {
           <Route element={<AppLayout />}>
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/hall-of-respect" element={<HallOfRespectPage />} />
             <Route path="/horses" element={<HorsesPage />} />
             <Route path="/horses/:id" element={<HorseDetailPage />} />
             <Route path="/adoption" element={<AdoptionPage />} />
