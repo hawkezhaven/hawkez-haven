@@ -10,8 +10,8 @@ const truthHits = [
   },
   {
     number: "02",
-    heading: "Respect isn't earned by the horse. It's owed to them.",
-    message: "Especially when they're frightened, vulnerable, sore or struggling.",
+    heading: "When a horse is frightened, understanding is owed. Space is owed. The willingness to step back is ours to give.",
+    message: "Fear is not a challenge to win. Pause, listen, look for the reason and give the horse room to feel safe again.",
   },
   {
     number: "03",
