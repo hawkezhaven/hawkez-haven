@@ -56,6 +56,20 @@ export default function HubPage() {
         </div>
       </section>
 
+      {/* Hall of Respect feature */}
+      <section className="bg-[#ede5d4] py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-[#1a1a18] text-[#f5f0e8] rounded-[2rem] p-8 md:p-12 grid md:grid-cols-[1fr_auto] gap-8 items-center">
+            <div>
+              <p className="text-xs tracking-[.18em] uppercase text-[#d4ad43]">Hawkez Haven — Second Chances</p>
+              <h2 className="mt-3 font-serif text-4xl md:text-5xl">The Horses’ Hall of Respect</h2>
+              <p className="mt-5 max-w-3xl text-[#f5f0e8]/75 leading-relaxed">Truth hits, thoughtful horsemanship and reminders that horses deserve understanding, dignity and respect. A place to question, learn and keep the horse at the centre.</p>
+            </div>
+            <Link to="/hall-of-respect" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#b8922a] px-7 py-3 text-sm font-medium text-white hover:bg-[#8c6e1e] transition-colors whitespace-nowrap">Enter the Hall <ArrowRight size={16} /></Link>
+          </div>
+        </div>
+      </section>
+
       {/* Horse Adoption NZ Hub article */}
       <section className="bg-[#ede5d4] py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
