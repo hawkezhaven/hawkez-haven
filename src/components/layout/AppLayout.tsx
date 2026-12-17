@@ -26,7 +26,7 @@ const heroImages: Record<string, string> = {
 };
 
 const pageLabels: Record<string, string> = {
-  about: "About",
+  about: "About",\n  "hall-of-respect": "Hall of Respect",
   horses: "Our Horses",
   adoption: "Adoption",
   foster: "Foster",

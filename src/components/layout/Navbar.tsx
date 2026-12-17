@@ -5,6 +5,7 @@ import { Menu, X, ChevronDown } from "lucide-react";
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "The Horses’ Hall of Respect", href: "/hall-of-respect" },
   { label: "Horses", href: "/horses" },
   { label: "Support Us", href: "/support" },
   { label: "Volunteer", href: "/volunteer" },
@@ -18,6 +19,7 @@ const MORE_LINKS = [
   { label: "Education & Horsemanship", href: "/education" },
   { label: "Behind the Fence — Education Hub", href: "/hub/behind-the-fence" },
   { label: "The Hub", href: "/hub" },
+  { label: "The Horses’ Hall of Respect", href: "/hall-of-respect" },
   { label: "Frequently Asked Questions", href: "/faq" },
   { label: "Gift Cards", href: "/gift-card" },
 ];
