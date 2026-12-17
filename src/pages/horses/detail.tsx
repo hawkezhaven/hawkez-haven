@@ -54,7 +54,7 @@ export default function HorseDetailPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           <div className="relative">
-            <img src={horse.image} alt={horse.name} width={1200} height={900} className="w-full rounded-3xl object-cover aspect-[4/3]" />
+            <img src={horse.image} alt={horse.name} width={1200} height={900} className="w-full h-auto max-h-[680px] rounded-3xl object-contain bg-[#1a1a18]" />
             <div className="absolute top-5 left-5 flex flex-wrap gap-2">
               <span className={`px-4 py-1.5 rounded-full text-[0.65rem] tracking-[0.18em] uppercase font-medium ${horse.status === "Permanent Resident" ? "bg-[#1a1a18] text-[#b8922a]" : "bg-[#ede5d4] text-[#1a1a18]"}`}>
                 {horse.status}
