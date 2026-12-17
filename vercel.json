@@ -41,6 +41,7 @@
   ],
   "rewrites": [
     { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/hall-of-respect", "destination": "/index.html" },
     { "source": "/horses", "destination": "/horses/index.html" },
     { "source": "/horses/rip", "destination": "/horses/rip/index.html" },
     { "source": "/horses/haven", "destination": "/horses/haven/index.html" },
