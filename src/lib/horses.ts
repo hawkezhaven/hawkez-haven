@@ -257,7 +257,7 @@ Care, Health & Well-being:
     id: "diablo",
     name: "Diablo",
     status: "Permanent Resident",
-    sex: "Colt",
+    sex: "Stallion",
     breed: "Thoroughbred",
     journeyBegan: "2025",
     tagline: "Our tiny little rebel.",
