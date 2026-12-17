@@ -6,7 +6,7 @@ const truthHits = [
   {
     number: "01",
     heading: "A new trend is not a welfare upgrade just because it's trending.",
-    message: "Don't make the horse pay the price for someone's experiment.",
+    message: "If a new trend comes along, don't assume it's an improvement. Above all, don't make the horse pay the price for someone's experiment.",
   },
   {
     number: "02",
@@ -20,7 +20,7 @@ const truthHits = [
   },
   {
     number: "04",
-    heading: "Question everything. Learn constantly. Don't fix what isn't broken.",
+    heading: "Question everything. Learn constantly. But don't fix what isn't broken.",
     message: "Experience matters. Evidence matters. The horse matters most.",
   },
   {
@@ -33,7 +33,7 @@ const truthHits = [
 export default function HallOfRespectPage() {
   useEffect(() => {
     document.title = "The Horses' Hall of Respect | Hawkez Haven – Second Chances";
-    const description = "The Hawkez Haven Hall of Respect: truth hits, thoughtful horsemanship and a reminder that horses deserve understanding, dignity and respect.";
+    const description = "The Hawkez Haven Hall of Respect: a tribute to the horses who helped shape our world, and a call for thoughtful, evidence-led horsemanship that puts welfare first.";
     let meta = document.querySelector('meta[name="description"]');
     if (!meta) {
       meta = document.createElement("meta");
@@ -71,11 +71,20 @@ export default function HallOfRespectPage() {
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
         <div className="max-w-3xl mx-auto text-center">
           <Heart className="mx-auto text-[#b8922a]" size={34} strokeWidth={1.5} />
-          <p className="mt-5 text-xs tracking-[.18em] uppercase text-[#8c6e1e] font-semibold">The heart of it</p>
+          <p className="mt-5 text-xs tracking-[.18em] uppercase text-[#8c6e1e] font-semibold">A legacy we should never take for granted</p>
           <h2 className="mt-4 font-serif text-4xl md:text-5xl leading-tight">They helped build our world.</h2>
           <p className="mt-3 font-serif text-3xl md:text-4xl text-[#8c6e1e]">The least we can do is respect theirs.</p>
           <p className="mt-7 text-[#4a4a42] leading-relaxed">
-            For generations, horses have carried people and goods, worked farms, travelled roads and served alongside humans in times of peace and war. The world changed as machines took over many of those roles. But a horse's value was never meant to depend on how useful they were to us.
+            Before engines and modern machinery, horses helped plough the fields that grew our food. They carried harvests and supplies to the people who needed them, transported the sick and injured, and carried the dead to their final resting places. They moved people and goods, connected communities and helped shape everyday life.
+          </p>
+          <p className="mt-5 text-[#4a4a42] leading-relaxed">
+            In wartime, horses carried soldiers, weapons, equipment and provisions across exhausting distances and brutal terrain. Many suffered terribly and died in service. Their contribution was immense, even when the cost to them was heartbreaking.
+          </p>
+          <p className="mt-5 text-[#4a4a42] leading-relaxed">
+            Their history was not always kind, and we should never pretend it was. But we can honour what they gave by doing better with what we know now. We have more knowledge, more choices and more responsibility than ever. Progress should mean a better life for the horse — not another experiment at their expense.
+          </p>
+          <p className="mt-7 font-serif text-2xl text-[#1a1a18]">
+            Their worth was never just what they could carry, pull, win or provide.
           </p>
         </div>
       </section>
@@ -115,7 +124,7 @@ export default function HallOfRespectPage() {
           </div>
           <div className="space-y-5 text-[#4a4a42] leading-relaxed">
             <p>Respect means noticing when a horse is worried, uncomfortable, confused or asking for space. It means considering pain, health, history and environment rather than rushing to judgement.</p>
-            <p>It means being willing to learn, to question our habits and to change when a better, safer and kinder approach is supported by evidence. It also means recognising that new does not automatically mean better, and traditional does not automatically mean wrong.</p>
+            <p>It means being willing to learn, to question our habits and to change when a better, safer and kinder approach is supported by evidence. It also means recognising that new does not automatically mean better, and traditional does not automatically mean right.</p>
             <p>We don't need to agree on every method to agree on this: the horse's welfare must come first.</p>
           </div>
         </div>
