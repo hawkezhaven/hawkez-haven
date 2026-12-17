@@ -273,7 +273,7 @@ Care, Health & Well-being:
     height: "14.1hh",
     age: "3 years",
     colour: "Redwood Bay",
-    image: "/images/diablo.jpg",
+    image: "/images/diablo road ride03.jpg",
     lookingForward: "Diablo will remain a permanent member of Hawkez Haven, growing up alongside our herd and completing his education at his own pace.",
     fullStory: `Diablo arrived at Hawkez Haven as a tiny two-year-old colt.
 
