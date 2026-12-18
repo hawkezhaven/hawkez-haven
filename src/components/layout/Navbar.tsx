@@ -54,7 +54,7 @@ export default function Navbar() {
       <header className={`sticky top-0 z-50 transition-all duration-500 ${navBg}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-6 py-4">
           <Link to="/" aria-label="Hawkez Haven — Home" className="shrink-0">
-            <img src="/images/horizontal-v2.webp" alt="Hawkez Haven" className="h-16 w-auto object-contain" />
+            <img src="/images/hawkez-logo-black-gold.png" alt="Hawkez Haven" className="h-20 sm:h-24 w-auto object-contain" />
           </Link>
           <nav className="hidden md:flex items-center justify-end gap-5 lg:gap-7">
             {NAV_LINKS.map(({ label, href }) => (
