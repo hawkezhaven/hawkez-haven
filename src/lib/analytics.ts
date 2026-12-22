@@ -3,6 +3,7 @@ export type AnalyticsEvent =
   | "horse_sponsorship_click"
   | "horse_support_click"
   | "adoption_enquiry_click"
+  | "adoption_lease_information_click"
   | "foster_enquiry_click"
   | "volunteer_enquiry_click"
   | "sponsorship_click"
