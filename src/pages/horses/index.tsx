@@ -147,18 +147,18 @@ export default function HorsesPage() {
       {/* CTA Section */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         <h2 className="font-serif text-4xl md:text-5xl text-[#1a1a18] max-w-2xl mx-auto">
-          Thinking about adoption or sponsorship?
+          Thinking about adoption, a lease or sponsorship?
         </h2>
         <p className="mt-4 text-[#4a4a42] max-w-lg mx-auto">
-          Every connection starts with a conversation. We'd love to hear from you.
+          Explore how adoption, leasing and supported trials work, or find out how you can support a horse's journey.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link
             to="/adoption"
-            onClick={() => trackEvent("adoption_enquiry_click", { location: "horses_cta" })}
+            onClick={() => trackEvent("adoption_lease_information_click", { location: "horses_cta" })}
             className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer"
           >
-            Adoption enquiry <ArrowRight size={16} />
+            Adoption & Lease Information <ArrowRight size={16} />
           </Link>
           <Link
             to="/sponsorship"
