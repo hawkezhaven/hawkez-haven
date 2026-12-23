@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { useServiceWorker } from "@/hooks/use-service-worker.ts";
 import { DefaultProviders } from "./components/providers/default.tsx";
@@ -27,6 +27,7 @@ import TermsPage from "./pages/terms.tsx";
 import EnquiryPage from "./pages/enquire/EnquiryPage.tsx";
 import FAQPage from "./pages/faq.tsx";
 import HallOfRespectPage from "./pages/hall-of-respect.tsx";
+const AdoptLeasePage = lazy(() => import("./pages/adopt-lease.tsx"));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -52,6 +53,7 @@ export default function App() {
             <Route path="/horses" element={<HorsesPage />} />
             <Route path="/horses/:id" element={<HorseDetailPage />} />
             <Route path="/adoption" element={<AdoptionPage />} />
+            <Route path="/adopt-lease" element={<Suspense fallback={null}><AdoptLeasePage /></Suspense>} />
             <Route path="/sponsorship" element={<SponsorshipPage />} />
             <Route path="/foster" element={<FosterPage />} />
             <Route path="/volunteer" element={<VolunteerPage />} />

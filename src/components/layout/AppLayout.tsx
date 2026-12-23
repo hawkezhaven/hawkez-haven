@@ -30,6 +30,7 @@ const pageLabels: Record<string, string> = {
   "hall-of-respect": "Hall of Respect",
   horses: "Our Horses",
   adoption: "Adoption",
+  "adopt-lease": "Adopt / Lease",
   foster: "Foster",
   volunteer: "Volunteer",
   support: "Support",
