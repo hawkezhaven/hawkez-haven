@@ -15,6 +15,7 @@ const NAV_LINKS = [
 const MORE_LINKS = [
   { label: "Adoption", href: "/adoption" },
   { label: "Adopt / Lease", href: "/adopt-lease" },
+  { label: "Adoption & Care Lease Applications", href: "/adoption-care-lease-applications" },
   { label: "Sponsorship", href: "/sponsorship" },
   { label: "Foster Program", href: "/foster" },
   { label: "Education & Horsemanship", href: "/education" },
