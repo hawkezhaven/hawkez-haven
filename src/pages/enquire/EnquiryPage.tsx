@@ -5,7 +5,7 @@ const EXPERIENCE_OPTIONS: string[] = [
   "Horse Care & Discovery — optional donation",
   "Inside the Herd — optional donation (bring a packed lunch and drink)",
   "Groundwork & Connection — optional donation",
-  "Riding Lessons — $50 for ages 15 and under; $70 for ages 16 and over",
+  "Riding Lessons — $50 an hour for ages 8 and up; koha / donation of the family's choice for ages 7 and under",
   "Rescue & Rehabilitation — optional donation",
   "Jasper & Onyx — optional donation",
 ];
@@ -54,7 +54,7 @@ const ENQUIRY_TYPES: Record<string, { title: string; subtitle: string; fields: {
   },
   experiences: {
     title: "Summer Experience & Horsemanship Enquiry",
-    subtitle: "Every visit is arranged individually. Only the six experiences listed are offered. Donations for experience visits are entirely optional, with no fixed fee. Riding lessons are separately priced at $50 for ages 15 and under and $70 for ages 16 and over. Horses are not pre-booked: horse and activity suitability depends on each horse’s schooling, behaviour, confidence and learning skills at the time.",
+    subtitle: "Every visit is arranged individually. Only the six experiences listed are offered. Donations for experience visits are entirely optional, with no fixed fee. Riding lessons are $50 an hour for ages 8 and up, and koha / donation of the family's choice for ages 7 and under. Horses are not pre-booked: horse and activity suitability depends on each horse’s schooling, behaviour, confidence and learning skills at the time.",
     fields: [
       { id: "experience", label: "Which experience are you enquiring about?", type: "select", options: EXPERIENCE_OPTIONS },
       { id: "people", label: "Number of participants" },
