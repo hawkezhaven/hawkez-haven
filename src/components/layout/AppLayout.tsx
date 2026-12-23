@@ -31,6 +31,7 @@ const pageLabels: Record<string, string> = {
   horses: "Our Horses",
   adoption: "Adoption",
   "adopt-lease": "Adopt / Lease",
+  "adoption-care-lease-applications": "Adoption & Care Lease Applications",
   foster: "Foster",
   volunteer: "Volunteer",
   support: "Support",

@@ -28,6 +28,7 @@ import EnquiryPage from "./pages/enquire/EnquiryPage.tsx";
 import FAQPage from "./pages/faq.tsx";
 import HallOfRespectPage from "./pages/hall-of-respect.tsx";
 const AdoptLeasePage = lazy(() => import("./pages/adopt-lease.tsx"));
+const AdoptionCareLeaseApplicationsPage = lazy(() => import("./pages/adoption-care-lease-applications.tsx"));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -54,6 +55,7 @@ export default function App() {
             <Route path="/horses/:id" element={<HorseDetailPage />} />
             <Route path="/adoption" element={<AdoptionPage />} />
             <Route path="/adopt-lease" element={<Suspense fallback={null}><AdoptLeasePage /></Suspense>} />
+            <Route path="/adoption-care-lease-applications" element={<Suspense fallback={null}><AdoptionCareLeaseApplicationsPage /></Suspense>} />
             <Route path="/sponsorship" element={<SponsorshipPage />} />
             <Route path="/foster" element={<FosterPage />} />
             <Route path="/volunteer" element={<VolunteerPage />} />

@@ -147,12 +147,12 @@ export default function AdoptLeasePage() {
                   ))}
                 </div>
                 <div className="mt-6 flex flex-wrap gap-3">
-                  <a
-                    href={`mailto:hawkezhaven@gmail.com?subject=${encodeURIComponent(`Enquiry about ${horse.name}`)}`}
+                  <Link
+                    to={`/adoption-care-lease-applications#${horse.placement.toLowerCase().includes("lease") ? "care-lease" : "adoption"}`}
                     className="inline-flex items-center gap-2 px-6 py-3 bg-[#1a1a18] text-[#f5f0e8] text-sm font-medium rounded-full hover:bg-[#b8922a] transition-colors"
                   >
                     Enquire about {horse.name} <ArrowRight size={16} />
-                  </a>
+                  </Link>
                   <a
                     href="tel:+642040536441"
                     className="inline-flex items-center px-6 py-3 border border-[#1a1a18]/25 text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#ede5d4] transition-colors"
@@ -208,7 +208,7 @@ export default function AdoptLeasePage() {
         </div>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
-            to="/enquire/adoption"
+            to="/adoption-care-lease-applications"
             className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors"
           >
             Start an enquiry <ArrowRight size={16} />
