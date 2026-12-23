@@ -69,7 +69,7 @@ export default function AdoptionCareLeaseApplicationsPage() {
             <button type="button" onClick={() => choose("adoption")} className="inline-flex justify-center items-center gap-2 px-7 py-4 bg-[#b8922a] text-white text-sm font-semibold tracking-wide rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
               APPLY TO ADOPT <ArrowRight size={16} />
             </button>
-            <button type="button" onClick={() => downloadPdf("adoption")} className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#1a1a18]/25 text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#ede5d4] transition-colors cursor-pointer">
+            <button type="button" onClick={() => downloadPdf("adoption")} className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#1a1a18]/25 text-[#1a1a18] bg-transparent text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#ede5d4] transition-colors cursor-pointer">
               <Download size={16} /> Download Master Adoption Application &amp; Questionnaire (PDF)
             </button>
           </div>
@@ -143,8 +143,8 @@ export default function AdoptionCareLeaseApplicationsPage() {
           </p>
         </div>
         <div className="mt-8 flex gap-3">
-          <button type="button" onClick={() => setPathway("adoption")} className={`px-5 py-2.5 rounded-full text-sm font-medium cursor-pointer ${pathway === "adoption" ? "bg-[#1a1a18] text-[#f5f0e8]" : "border border-[#1a1a18]/25"}`}>Adoption</button>
-          <button type="button" onClick={() => setPathway("lease")} className={`px-5 py-2.5 rounded-full text-sm font-medium cursor-pointer ${pathway === "lease" ? "bg-[#1a1a18] text-[#f5f0e8]" : "border border-[#1a1a18]/25"}`}>Care Lease</button>
+          <button type="button" onClick={() => setPathway("adoption")} className={`px-5 py-2.5 rounded-full text-sm font-medium cursor-pointer ${pathway === "adoption" ? "bg-[#1a1a18] text-[#f5f0e8]" : "border border-[#1a1a18]/25 text-[#1a1a18] bg-transparent"}`}>Adoption</button>
+          <button type="button" onClick={() => setPathway("lease")} className={`px-5 py-2.5 rounded-full text-sm font-medium cursor-pointer ${pathway === "lease" ? "bg-[#1a1a18] text-[#f5f0e8]" : "border border-[#1a1a18]/25 text-[#1a1a18] bg-transparent"}`}>Care Lease</button>
         </div>
         <div className="mt-8">
           <EnquiryForm
