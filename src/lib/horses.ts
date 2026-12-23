@@ -295,7 +295,6 @@ Care, Health & Well-being:
     storyTitle: "Joey - The Horse Who Refused to Retire",
     disciplines: [
       "Pleasure Riding",
-      "Groundwork",
       "Companionship",
       "Light Hacking"
     ],
@@ -307,7 +306,7 @@ Care, Health & Well-being:
     lookingForward: "Joey is available for the right foster or long-term lease arrangement. He will remain a Hawkez Haven horse, with the rescue retaining his ownership and providing a safety net if his circumstances ever change. We are looking for a kind, knowledgeable home that will value his comfort, experience, and gentle nature.",
     fullStory: `Joey, previously known as Rampant, came to Hawkez Haven with a well-known racing past and a new chapter ahead of him. These days, this older Thoroughbred needs a quieter approach and thoughtful management rather than a demanding workload.
 
-Joey can be sensitive on hard or stony ground and may need hoof protection for comfort. He also needs careful pasture management and a steady routine. He is best suited to light pleasure riding, quiet hacks and groundwork, not jumping, competition or intense schooling.
+Joey can be sensitive on hard or stony ground and may need hoof protection for comfort. He also needs careful pasture management and a steady routine. He must not have any groundwork done. He is only to go for an outing hack — light pleasure adventure with someone who wants or needs a more woah, steady riding partner. Not jumping, competition or intense schooling.
 
 Joey is a gentle horse who responds to calm, patient handling. He is available for a suitable foster or long-term lease arrangement, but remains a Hawkez Haven horse. This is not an outright sale or permanent transfer; if his circumstances change, he will always have a safe place with us.
 
