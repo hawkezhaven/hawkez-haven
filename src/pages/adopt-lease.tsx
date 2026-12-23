@@ -2,10 +2,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import {
   havenPhoto,
-  joeyPhoto1,
   joeyPhoto2,
   kahuPhoto1,
-  kahuPhoto2,
   ritzPhoto,
 } from "./adopt-lease-photos.ts";
 
@@ -27,10 +25,7 @@ const horses: Horse[] = [
       "His placement is suited to outings, hacks and light pleasure adventures with a calm, steady and confident partner.",
       "No groundwork placement is being offered.",
     ],
-    photos: [
-      { src: joeyPhoto1, alt: "Joey grazing at Hawkez Haven", position: "50% 32%" },
-      { src: joeyPhoto2, alt: "Joey standing in his paddock at Hawkez Haven", position: "50% 38%" },
-    ],
+    photos: [{ src: joeyPhoto2, alt: "Joey standing in his paddock at Hawkez Haven", position: "50% 38%" }],
   },
   {
     name: "RITZ",
@@ -52,7 +47,7 @@ const horses: Horse[] = [
       "We currently have prospective lessees arranging visits to meet Haven and explore whether the right partnership may be possible.",
       "Her forever home remains Hawkez Haven. Any lease arrangement will be carefully considered, with her welfare, routine and ongoing role in mind.",
     ],
-    photos: [{ src: havenPhoto, alt: "Haven standing beside a young visitor at Hawkez Haven", position: "50% 22%" }],
+    photos: [{ src: havenPhoto, alt: "Haven standing beside a young visitor at Hawkez Haven", position: "50% 10%" }],
   },
   {
     name: "KAHU",
@@ -62,10 +57,7 @@ const horses: Horse[] = [
       "Expected availability from mid-January 2027, subject to soundness and final assessment.",
       "Further suitability and placement details will be discussed with approved applicants.",
     ],
-    photos: [
-      { src: kahuPhoto1, alt: "Kahu grazing beside a fence at Hawkez Haven", position: "50% 38%" },
-      { src: kahuPhoto2, alt: "Kahu grazing in the sunshine at Hawkez Haven", position: "50% 28%" },
-    ],
+    photos: [{ src: kahuPhoto1, alt: "Kahu grazing beside a fence at Hawkez Haven", position: "50% 38%" }],
   },
 ];
 
