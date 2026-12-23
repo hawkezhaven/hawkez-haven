@@ -14,7 +14,7 @@ type Horse = {
   subtitle: string;
   placement: string;
   paragraphs: string[];
-  photos: { src: string; alt: string }[];
+  photos: { src: string; alt: string; position: string }[];
 };
 
 const horses: Horse[] = [
@@ -28,8 +28,8 @@ const horses: Horse[] = [
       "No groundwork placement is being offered.",
     ],
     photos: [
-      { src: joeyPhoto1, alt: "Joey grazing at Hawkez Haven" },
-      { src: joeyPhoto2, alt: "Joey standing in his paddock at Hawkez Haven" },
+      { src: joeyPhoto1, alt: "Joey grazing at Hawkez Haven", position: "50% 32%" },
+      { src: joeyPhoto2, alt: "Joey standing in his paddock at Hawkez Haven", position: "50% 38%" },
     ],
   },
   {
@@ -41,7 +41,7 @@ const horses: Horse[] = [
       "Ritz is enjoying road and river pleasure hacking, with his schooling and ridden education continuing to develop as he comes back into work following winter.",
       "As more education, experience and progress are invested in him, his adoption contribution tier may be reviewed to reflect that development.",
     ],
-    photos: [{ src: ritzPhoto, alt: "Ritz standing in a green paddock at Hawkez Haven" }],
+    photos: [{ src: ritzPhoto, alt: "Ritz standing in a green paddock at Hawkez Haven", position: "50% 32%" }],
   },
   {
     name: "HAVEN",
@@ -52,7 +52,7 @@ const horses: Horse[] = [
       "We currently have prospective lessees arranging visits to meet Haven and explore whether the right partnership may be possible.",
       "Her forever home remains Hawkez Haven. Any lease arrangement will be carefully considered, with her welfare, routine and ongoing role in mind.",
     ],
-    photos: [{ src: havenPhoto, alt: "Haven standing beside a young visitor at Hawkez Haven" }],
+    photos: [{ src: havenPhoto, alt: "Haven standing beside a young visitor at Hawkez Haven", position: "50% 22%" }],
   },
   {
     name: "KAHU",
@@ -63,8 +63,8 @@ const horses: Horse[] = [
       "Further suitability and placement details will be discussed with approved applicants.",
     ],
     photos: [
-      { src: kahuPhoto1, alt: "Kahu grazing beside a fence at Hawkez Haven" },
-      { src: kahuPhoto2, alt: "Kahu grazing in the sunshine at Hawkez Haven" },
+      { src: kahuPhoto1, alt: "Kahu grazing beside a fence at Hawkez Haven", position: "50% 38%" },
+      { src: kahuPhoto2, alt: "Kahu grazing in the sunshine at Hawkez Haven", position: "50% 28%" },
     ],
   },
 ];
@@ -120,16 +120,28 @@ export default function AdoptLeasePage() {
               key={horse.name}
               className="bg-white rounded-3xl overflow-hidden border border-[#ddd4be]/60 shadow-sm flex flex-col"
             >
-              <div className={`grid ${horse.photos.length > 1 ? "grid-cols-2" : "grid-cols-1"}`}>
-                {horse.photos.map((photo) => (
-                  <img
-                    key={photo.alt}
-                    src={photo.src}
-                    alt={photo.alt}
-                    loading="lazy"
-                    className="w-full h-72 object-cover"
-                  />
-                ))}
+              <div className="w-full overflow-hidden">
+                <img
+                  src={horse.photos[0].src}
+                  alt={horse.photos[0].alt}
+                  loading="lazy"
+                  style={{ objectPosition: horse.photos[0].position }}
+                  className="block w-full aspect-[4/3] object-cover"
+                />
+                {horse.photos.length > 1 && (
+                  <div className="grid grid-cols-2 gap-2 p-2">
+                    {horse.photos.map((photo) => (
+                      <img
+                        key={photo.alt}
+                        src={photo.src}
+                        alt={photo.alt}
+                        loading="lazy"
+                        style={{ objectPosition: photo.position }}
+                        className="block w-full aspect-[4/3] object-cover rounded-2xl"
+                      />
+                    ))}
+                  </div>
+                )}
               </div>
               <div className="p-8 flex flex-col flex-1">
                 <h2 className="font-serif text-4xl text-[#1a1a18]">{horse.name}</h2>
