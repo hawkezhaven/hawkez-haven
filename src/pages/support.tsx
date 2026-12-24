@@ -68,7 +68,7 @@ export default function SupportPage() {
           </div>
           <h1 className="mt-6 font-serif text-5xl md:text-6xl text-[#f5f0e8] leading-tight max-w-3xl">Be part of every journey.</h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Every dollar goes straight into the paddock — feed, farrier, vet, or the quiet comfort of knowing someone cares.
+            Contributions help towards the costs of feed, farrier, vet, or the quiet comfort of knowing someone cares.
           </p>
         </div>
       </section>
