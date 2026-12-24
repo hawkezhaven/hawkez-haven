@@ -113,7 +113,7 @@ export default function SponsorshipPage() {
             Be their person from anywhere.
           </h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Sponsorship directly funds the rehabilitation, nutrition, and daily welfare of horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey.
+            Sponsorship contributions directly support the rehabilitation, nutrition, and daily welfare of horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey.
           </p>
         </div>
       </section>
@@ -214,7 +214,7 @@ export default function SponsorshipPage() {
           </div>
           <h2 className="font-serif text-4xl text-[#1a1a18] mb-3">Meet the Hawkez Haven crew</h2>
           <p className="text-[#4a4a42] mb-10 max-w-xl">
-            Choose a horse whose story speaks to you. Every sponsorship directly funds their ongoing feed, farrier, and care.
+            Choose a horse whose story speaks to you. Every sponsorship contributes towards their ongoing feed, farrier, and care.
           </p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {SPONSORABLE_HORSES.map((horse) => (
