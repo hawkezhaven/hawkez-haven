@@ -224,7 +224,7 @@ export default function SponsorshipPage() {
                     src={horse.id === "pedro" ? "/images/pedro-sponsorship.webp" : horse.image}
                     alt={horse.name}
                     loading="lazy"
-                    className="h-full w-full object-cover"
+                    className={`h-full w-full object-cover ${horse.id === "diablo" ? "object-top" : ""}`}
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded-full text-[0.6rem] tracking-widest uppercase font-medium bg-[#1a1a18] text-[#b8922a]">
                     {horse.status}
@@ -259,7 +259,7 @@ export default function SponsorshipPage() {
           </p>
           <div className="grid sm:grid-cols-2 gap-5">
             {ESSENTIAL_CARE_HORSES.map((horse) => (
-              <div key={horse.id} className="bg-white rounded-2xl border border-[#ddd4be]/50 p-6">
+              <div key={horse.id} className="bg-white rounded-2xl border border-[#ddd4be]/50 p-6">{horse.id === "pedro" && (<img src="/images/pedro-sponsorship.webp" alt={horse.name} loading="lazy" className="mb-5 aspect-[16/10] w-full rounded-xl object-cover" />)}
                 <h3 className="font-serif text-2xl text-[#1a1a18]">{horse.name}</h3>
                 <p className="text-sm text-[#4a4a42] mt-2 leading-relaxed">
                   Permanent Hawkez Haven horse • Long-term lease
