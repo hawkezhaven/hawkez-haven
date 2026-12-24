@@ -3,21 +3,6 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Download, ShieldCheck } from "lucide-react";
 import EnquiryForm from "./_components/EnquiryForm.tsx";
 
-async function downloadPdf(kind: "adoption" | "lease") {
-  const mod = kind === "adoption"
-    ? await import("./adoption-application-pdf.ts")
-    : await import("./care-lease-application-pdf.ts");
-  const bytes = Uint8Array.from(atob(mod.pdfBase64), (c) => c.charCodeAt(0));
-  const url = URL.createObjectURL(new Blob([bytes], { type: "application/pdf" }));
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = kind === "adoption"
-    ? "Hawkez-Haven-Master-Adoption-Application.pdf"
-    : "Hawkez-Haven-Master-Care-Lease-Agreement-and-Application.pdf";
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 4000);
-}
-
 const process = [
   "Submit an adoption or lease application.",
   "Hawkez Haven reviews the application.",
@@ -69,9 +54,9 @@ export default function AdoptionCareLeaseApplicationsPage() {
             <button type="button" onClick={() => choose("adoption")} className="inline-flex justify-center items-center gap-2 px-7 py-4 bg-[#b8922a] text-white text-sm font-semibold tracking-wide rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
               APPLY TO ADOPT <ArrowRight size={16} />
             </button>
-            <button type="button" onClick={() => downloadPdf("adoption")} className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#1a1a18]/25 text-[#1a1a18] bg-transparent text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#ede5d4] transition-colors cursor-pointer">
+            <a href="/forms/Master_Adoption_Application.pdf" download className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#1a1a18]/25 text-[#1a1a18] bg-transparent text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#ede5d4] transition-colors cursor-pointer">
               <Download size={16} /> Download Master Adoption Application &amp; Questionnaire (PDF)
-            </button>
+            </a>
           </div>
         </article>
 
@@ -87,9 +72,9 @@ export default function AdoptionCareLeaseApplicationsPage() {
             <button type="button" onClick={() => choose("lease")} className="inline-flex justify-center items-center gap-2 px-7 py-4 bg-[#b8922a] text-white text-sm font-semibold tracking-wide rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
               ENQUIRE ABOUT LEASING <ArrowRight size={16} />
             </button>
-            <button type="button" onClick={() => downloadPdf("lease")} className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#f5f0e8]/40 text-[#f5f0e8] text-sm font-medium rounded-full hover:bg-white/10 transition-colors cursor-pointer">
+            <a href="/forms/Master_Care_Lease_Agreement___Application.pdf" download className="inline-flex justify-center items-center gap-2 px-7 py-3 border border-[#f5f0e8]/40 text-[#f5f0e8] text-sm font-medium rounded-full hover:bg-white/10 transition-colors cursor-pointer">
               <Download size={16} /> Download Master Care Lease Agreement &amp; Application (PDF)
-            </button>
+            </a>
           </div>
         </article>
       </section>
