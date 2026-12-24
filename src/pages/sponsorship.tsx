@@ -40,7 +40,7 @@ const TIERS = [
     name: "Guardian Sponsor",
     amount: 120,
     label: "$120/mo",
-    purpose: "Guardian sponsorship is our whole-horse support tier. Your sponsorship contributes towards your selected horse's feed, hoof care, routine health needs, rehabilitation and everyday wellbeing — helping Hawkez Haven provide the ongoing care they need throughout their journey.",
+    purpose: "Guardian sponsorship is our whole-horse support tier. Your sponsorship contributes towards your selected horse's feed, hoof care, routine health needs, rehabilitation and everyday wellbeing — helping Hawkez Haven provide the ongoing care they need throughout their journey. Sponsorship does not guarantee coverage of all of a horse's expenses.",
     benefits: [
       "Recognition/thank-you on Hawkez Haven social media (with your consent)",
       "Hawkez Haven Guardian Sponsorship Certificate connected to your chosen horse",
