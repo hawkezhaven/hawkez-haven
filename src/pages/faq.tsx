@@ -119,7 +119,7 @@ const FAQ_SECTIONS = [
       },
       {
         q: "Can I sponsor a horse?",
-        a: <>Yes. Hawkez Haven offers rescue-horse sponsorship, allowing supporters to contribute toward the care of an individual horse. <Link to="/sponsorship" className="text-[#8c6e1e] underline underline-offset-2">Learn about sponsorship</Link>.</>,
+        a: <>Yes. Hawkez Haven offers rescue-horse sponsorship, allowing supporters to contribute toward the care of an individual horse. Hawkez Haven – Second Chances is independently operated and not yet a registered charitable organisation. Donations and sponsorship contributions directly support the care of our horses and are not currently tax-deductible. <Link to="/sponsorship" className="text-[#8c6e1e] underline underline-offset-2">Learn about sponsorship</Link>.</>,
       },
       {
         q: "Can I donate hay, feed or equipment?",
