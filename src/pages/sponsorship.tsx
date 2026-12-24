@@ -328,8 +328,8 @@ export default function SponsorshipPage() {
         </div>
         <p className="text-xs text-[#4a4a42] leading-relaxed">
           Hawkez Haven is a dedicated, self-funded grassroots equine rehabilitation haven based in New Zealand. 
-          100% of sponsorships and donations directly fund veterinary care, professional farrier services, quality nutrition, and rehabilitation supplies for our horses. 
-          Contributions are non-tax-deductible gifts directly supporting animal welfare.
+          Sponsorship contributions and donations directly support veterinary care, professional farrier services, quality nutrition and rehabilitation supplies for our horses. 
+          Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions directly support the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.
         </p>
       </section>
 
