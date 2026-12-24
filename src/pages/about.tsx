@@ -96,7 +96,7 @@ export default function AboutPage() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
         <h2 className="font-serif text-4xl md:text-5xl text-[#1a1a18] max-w-2xl mx-auto">Every Great Journey Begins With Compassion.</h2>
         <p className="mt-4 text-[#4a4a42]">Whether you are hoping to adopt, sponsor, volunteer or simply learn more, there is a place for you in this story.</p>
-        <div className="mt-8 flex flex-wrap justify-center gap-4">
+        <p className="mt-4 text-sm text-[#4a4a42] leading-relaxed max-w-2xl mx-auto">Hawkez Haven – Second Chances is independently operated and not yet a registered charitable organisation. Donations and sponsorship contributions directly support the care of our horses and are not currently tax-deductible.</p><div className="mt-8 flex flex-wrap justify-center gap-4">
           <Link to="/horses" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">Meet Our Horses <ArrowRight size={16} /></Link>
           <Link to="/adoption" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">Adoption</Link>
           <Link to="/support" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">Support A Second Chance</Link>

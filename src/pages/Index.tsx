@@ -365,14 +365,14 @@ export default function Index() {
           </div>
           <h2 className="mt-4 font-serif text-4xl md:text-5xl text-[#1a1a18]">
             You don't have to own a horse to change one's life.
-          </h2>
+          </h2><p className="mt-4 text-sm text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances is independently operated and not yet a registered charitable organisation. Donations and sponsorship contributions directly support the care of our horses and are not currently tax-deductible.</p>
         </div>
 
         <div className="mt-16 grid md:grid-cols-3 gap-6">
           {[
             {
               title: "Sponsor a horse",
-              desc: "From $50/month you cover feed, farrier and vet for a horse in our care.",
+              desc: "From $50/month, sponsorship contributes towards feed, farrier and vet care for a horse in our care.",
               cta: "Sponsor",
               href: "/sponsorship",
             },
@@ -384,7 +384,7 @@ export default function Index() {
             },
             {
               title: "Give a one-off gift",
-              desc: "Every dollar goes straight into hay, hoof care and rehabilitation.",
+              desc: "Your gift contributes towards hay, hoof care and rehabilitation.",
               cta: "Donate",
               href: "/support",
             },

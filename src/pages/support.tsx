@@ -68,7 +68,7 @@ export default function SupportPage() {
           </div>
           <h1 className="mt-6 font-serif text-5xl md:text-6xl text-[#f5f0e8] leading-tight max-w-3xl">Be part of every journey.</h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Every dollar goes straight into the paddock — feed, farrier, vet, or the quiet comfort of knowing someone cares.
+            Contributions help towards the costs of feed, farrier, vet, or the quiet comfort of knowing someone cares.
           </p>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function SupportPage() {
         </section>
       ))}
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"><div className="max-w-3xl mx-auto"><p className="text-sm text-[#4a4a42] leading-relaxed">The item amounts shown are contributions towards the costs described. Contributions may be pooled and used where they are most needed for the horses in our care, and do not guarantee that a specific item will be purchased or a specific expense will be covered.</p><p className="mt-4 text-sm text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions directly support the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.</p></div></section><section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="max-w-xl mx-auto text-center">
           <div className="flex items-center justify-center gap-3 mb-8">
             <span className="block h-px w-8 bg-[#b8922a]" />

@@ -40,7 +40,7 @@ const TIERS = [
     name: "Guardian Sponsor",
     amount: 120,
     label: "$120/mo",
-    purpose: "Guardian sponsorship is our whole-horse support tier. Your sponsorship contributes towards your selected horse's feed, hoof care, routine health needs, rehabilitation and everyday wellbeing — helping Hawkez Haven provide the ongoing care they need throughout their journey.",
+    purpose: "Guardian sponsorship is our whole-horse support tier. Your sponsorship contributes towards your selected horse's feed, hoof care, routine health needs, rehabilitation and everyday wellbeing — helping Hawkez Haven provide the ongoing care they need throughout their journey. Sponsorship does not guarantee coverage of all of a horse's expenses.",
     benefits: [
       "Recognition/thank-you on Hawkez Haven social media (with your consent)",
       "Hawkez Haven Guardian Sponsorship Certificate connected to your chosen horse",
@@ -113,7 +113,7 @@ export default function SponsorshipPage() {
             Be their person from anywhere.
           </h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Sponsorship directly funds the rehabilitation, nutrition, and daily welfare of horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey.
+            Sponsorship contributions directly support the rehabilitation, nutrition, and daily welfare of horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey.
           </p>
         </div>
       </section>
@@ -214,7 +214,7 @@ export default function SponsorshipPage() {
           </div>
           <h2 className="font-serif text-4xl text-[#1a1a18] mb-3">Meet the Hawkez Haven crew</h2>
           <p className="text-[#4a4a42] mb-10 max-w-xl">
-            Choose a horse whose story speaks to you. Every sponsorship directly funds their ongoing feed, farrier, and care.
+            Choose a horse whose story speaks to you. Every sponsorship contributes towards their ongoing feed, farrier, and care.
           </p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {SPONSORABLE_HORSES.map((horse) => (
@@ -224,7 +224,7 @@ export default function SponsorshipPage() {
                     src={horse.id === "pedro" ? "/images/pedro-sponsorship.webp" : horse.image}
                     alt={horse.name}
                     loading="lazy"
-                    className="h-full w-full object-cover"
+                    className={`h-full w-full object-cover ${horse.id === "diablo" ? "object-top" : ""}`}
                   />
                   <span className="absolute top-3 left-3 px-2 py-0.5 rounded-full text-[0.6rem] tracking-widest uppercase font-medium bg-[#1a1a18] text-[#b8922a]">
                     {horse.status}
@@ -259,7 +259,7 @@ export default function SponsorshipPage() {
           </p>
           <div className="grid sm:grid-cols-2 gap-5">
             {ESSENTIAL_CARE_HORSES.map((horse) => (
-              <div key={horse.id} className="bg-white rounded-2xl border border-[#ddd4be]/50 p-6">
+              <div key={horse.id} className="bg-white rounded-2xl border border-[#ddd4be]/50 p-6">{horse.id === "pedro" && (<img src="/images/pedro-sponsorship.webp" alt={horse.name} loading="lazy" className="mb-5 aspect-[16/10] w-full rounded-xl object-cover object-top" />)}
                 <h3 className="font-serif text-2xl text-[#1a1a18]">{horse.name}</h3>
                 <p className="text-sm text-[#4a4a42] mt-2 leading-relaxed">
                   Permanent Hawkez Haven horse • Long-term lease
@@ -328,8 +328,8 @@ export default function SponsorshipPage() {
         </div>
         <p className="text-xs text-[#4a4a42] leading-relaxed">
           Hawkez Haven is a dedicated, self-funded grassroots equine rehabilitation haven based in New Zealand. 
-          100% of sponsorships and donations directly fund veterinary care, professional farrier services, quality nutrition, and rehabilitation supplies for our horses. 
-          Contributions are non-tax-deductible gifts directly supporting animal welfare.
+          Sponsorship contributions and donations directly support veterinary care, professional farrier services, quality nutrition and rehabilitation supplies for our horses. 
+          Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions directly support the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.
         </p>
       </section>
 
