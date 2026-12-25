@@ -1,3 +1,5 @@
+import { ritzPhoto } from "./ritz-photo";
+
 export type HorseStatus = "Permanent Resident" | "Long-term Lease" | "Future Rehoming Candidate" | "Available for Adoption" | "Available for Foster or Lease" | "Available for Lease" | "Under Assessment" | "Placement Confirmed";
 
 export type Horse = {
@@ -265,7 +267,7 @@ Care, Health & Well-being:
     height: "17.0hh",
     age: "9 years",
     colour: "Plain Bay",
-    image: "/images/ritz.jpg",
+    image: ritzPhoto,
     lookingForward: "Ritz is continuing his rehabilitation and education. His future placement will be matched to an intermediate handler who understands sensitive Thoroughbreds.",
     fullStory: `Ritz is a striking 17hh Thoroughbred with plenty of presence, schooling and experience. Like every horse, he has his own needs and is best matched with people who understand his size, history and temperament.
 
