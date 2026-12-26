@@ -62,6 +62,10 @@ const horses: Horse[] = [
 ];
 
 export default function AdoptLeasePage() {
+  const isWinter = [5, 6, 7].includes(new Date().getMonth());
+  const visibleHorses = horses.filter((horse) =>
+    isWinter ? !horse.placement.toLowerCase().includes("adoption") : true
+  );
   return (
     <div className="bg-[#f5f0e8]">
       <section className="bg-[#1a1a18] text-[#f5f0e8] py-24 md:py-32">
@@ -112,8 +116,13 @@ export default function AdoptLeasePage() {
             Current Horse Opportunities
           </p>
         </div>
+        {isWinter && (
+          <p className="mt-6 max-w-3xl rounded-2xl border border-[#ddd4be] bg-white/70 p-5 text-sm leading-relaxed text-[#4a4a42]">
+            Adoption listings are paused for winter. Hawkez Haven does not rehome horses during this season, so horses who would otherwise be listed for adoption have been temporarily removed. Lease enquiries may still be considered individually where appropriate and welfare allows.
+          </p>
+        )}
         <div className="grid md:grid-cols-2 gap-8 mt-10">
-          {horses.map((horse) => (
+          {visibleHorses.map((horse) => (
             <article
               key={horse.name}
               className="bg-white rounded-3xl overflow-hidden border border-[#ddd4be]/60 shadow-sm flex flex-col"
