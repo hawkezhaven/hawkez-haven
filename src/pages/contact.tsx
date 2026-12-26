@@ -52,8 +52,14 @@ export default function ContactPage() {
           <div className="mt-10">
             <p className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#b8922a] mb-4">Follow our journey</p>
             <div className="space-y-3">
-              <a href="https://www.facebook.com/profile.php?id=61591877430343" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
-                Hawkez Haven – Second Chances
+              <a href="https://www.facebook.com/hawkezhavensecondchances" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
+                Facebook — Hawkez Haven – Second Chances
+              </a>
+              <a href="https://www.youtube.com/@HawkezHaven" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
+                YouTube — @HawkezHaven
+              </a>
+              <a href="https://horse.work/provider/hawkez-haven-ashhurst" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4a4a42] hover:text-[#b8922a] transition-colors">
+                horse.work — Hawkez Haven, Ashhurst
               </a>
             </div>
           </div>

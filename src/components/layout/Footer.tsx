@@ -29,9 +29,11 @@ export default function Footer() {
           <p className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#b8922a]">Get in Touch</p>
           <ul className="mt-5 space-y-4 text-sm text-[#f5f0e8]/75">
             <li>
-              <p className="text-[0.6rem] tracking-widest uppercase text-[#f5f0e8]/50">Facebook</p>
+              <p className="text-[0.6rem] tracking-widest uppercase text-[#f5f0e8]/50">Find us online</p>
               <div className="mt-2 flex flex-col gap-1.5">
-                <a href="https://www.facebook.com/profile.php?id=61591877430343" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("facebook_click", { location: "footer", destination: "hawkez_haven" })} className="hover:text-[#b8922a] transition-colors">Hawkez Haven – Second Chances</a>
+                <a href="https://www.facebook.com/hawkezhavensecondchances" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("facebook_click", { location: "footer", destination: "hawkez_haven" })} className="hover:text-[#b8922a] transition-colors">Facebook — Hawkez Haven – Second Chances</a>
+                <a href="https://www.youtube.com/@HawkezHaven" target="_blank" rel="noopener noreferrer" className="hover:text-[#b8922a] transition-colors">YouTube — @HawkezHaven</a>
+                <a href="https://horse.work/provider/hawkez-haven-ashhurst" target="_blank" rel="noopener noreferrer" className="hover:text-[#b8922a] transition-colors">horse.work — Hawkez Haven, Ashhurst</a>
               </div>
             </li>
             <li>
