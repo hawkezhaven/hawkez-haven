@@ -33,21 +33,12 @@ export default function AboutPage() {
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 md:pb-32">
         <div className="flex items-center gap-3 mb-4">
           <span className="block h-px w-8 bg-[#b8922a]" />
-          <p className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#b8922a]">About Heather & Hawkez Haven</p>
+          <p className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#b8922a]">The founder</p>
         </div>
         <h2 className="font-serif text-4xl md:text-5xl text-[#1a1a18] leading-tight">A life around horses led here.</h2>
-        <p className="mt-6 text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances was founded by Heather Hawker, also known as Heather Rankin and Hawkez. Her lifelong connection with horses and experience across riding, teaching, racetrack and stud work, and restarting horses helped shape the rescue’s welfare-first approach. Her journey with horses began when she was young. I taught myself to ride from around the age of 11, with help from my older sister, and horses became a constant part of my life.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Over the years, that journey took me through many different sides of the horse world. I spent years riding and caring for horses, teaching riding lessons, working around the racetrack, working at a stud, and restarting local horses in the Wairarapa and bringing them back into work.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">I learnt a lot along the way — about riding, handling, training, horse care and the different personalities and quirks that make every horse an individual.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">But it wasn't until Rip came into my life that my understanding of horses really began to change.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Rip wasn't simply another horse. He opened my eyes to a completely different way of looking at them. Through him, I began to understand that sometimes what a horse needs most isn't more pressure, more training or someone trying to make them fit into a mould.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Sometimes they need someone to stop, listen and see the horse underneath everything that has happened to them.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Rip showed me just how much patience, trust, time and understanding could change a horse. He challenged what I thought I knew and started me on a very different path — one where the horse's individual needs, experiences and wellbeing came first.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">That journey eventually became Hawkez Haven.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Hawkez Haven grew from years spent around horses, but also from everything Rip taught me about seeing them differently. It is not about having all the answers. It is about being willing to listen, learn, adapt and give each horse the time they need.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">That is the heart of Hawkez Haven: <strong>rescue, rehabilitation, education and responsible rehoming</strong>, with the welfare of the horse at the centre of every decision.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">Because sometimes a horse doesn't need someone to fix them.</p>
-        <p className="mt-4 text-[#4a4a42] leading-relaxed">They just need someone willing to give them a second chance.</p>
+        <p className="mt-6 text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances was founded by Heather Hawker, also known as Heather Rankin and Hawkez. Heather taught herself to ride from around the age of 11 with help from her older sister. Years spent riding, teaching, working around the racetrack and at a stud, and restarting horses in the Wairarapa all shaped her journey. But it was Rip who changed the way she understood horses and helped set Hawkez Haven on its welfare-first path.</p>
+        <p className="mt-4 text-[#4a4a42] leading-relaxed">The full story — from those early years with horses to the lessons that became the heart of Hawkez Haven — belongs to the person who lived it.</p>
+        <Link to="/founder-story" className="mt-7 inline-flex items-center gap-2 rounded-full bg-[#b8922a] px-7 py-3 text-sm font-medium text-white hover:bg-[#8c6e1e] transition-colors">Read Heather's founder story <ArrowRight size={16} /></Link>
       </section>
 
       <section className="bg-[#ede5d4] py-24 md:py-32">
