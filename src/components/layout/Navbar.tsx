@@ -13,6 +13,7 @@ const NAV_LINKS = [
 ];
 
 const MORE_LINKS = [
+  { label: "Meet the Founder — Heather Hawker", href: "/founder-story" },
   { label: "Adoption", href: "/adoption" },
   { label: "Adopt / Lease", href: "/adopt-lease" },
   { label: "Adoption & Care Lease Applications", href: "/adoption-care-lease-applications" },
