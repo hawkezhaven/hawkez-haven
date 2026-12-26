@@ -113,7 +113,7 @@ export default function SponsorshipPage() {
             Be their person from anywhere.
           </h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Sponsorship contributions directly support the rehabilitation, nutrition, and daily welfare of horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey.
+            Sponsorship contributions help meet the costs of rehabilitation, nutrition and everyday welfare for horses in our care. Choose the horse whose story speaks to you and become part of their ongoing journey. Contributions are pooled where needed and do not guarantee that a particular expense will be fully covered.
           </p>
         </div>
       </section>
@@ -214,7 +214,7 @@ export default function SponsorshipPage() {
           </div>
           <h2 className="font-serif text-4xl text-[#1a1a18] mb-3">Meet the Hawkez Haven crew</h2>
           <p className="text-[#4a4a42] mb-10 max-w-xl">
-            Choose a horse whose story speaks to you. Every sponsorship contributes towards their ongoing feed, farrier, and care.
+            Choose a horse whose story speaks to you. Sponsorship helps contribute towards feed, hoof care and other needs across the rescue. Contributions may be pooled and used where they are most needed.
           </p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {SPONSORABLE_HORSES.map((horse) => (
@@ -289,7 +289,7 @@ export default function SponsorshipPage() {
           </div>
           <h2 className="font-serif text-3xl text-[#1a1a18] mb-4">Support Hawkez Haven</h2>
           <p className="text-[#4a4a42] text-sm mb-8">
-            Every contribution — whether one-off or recurring — helps provide feed, farrier care, veterinary treatment, and rehabilitation for horses in our care.
+            Every contribution — whether one-off or recurring — helps towards the costs of feed, hoof care, veterinary treatment and rehabilitation for horses in our care.
           </p>
           <div className="bg-white rounded-2xl p-8 border border-[#ddd4be]/50">
             <PayPalButton containerId="sponsorship-page" />
@@ -328,8 +328,8 @@ export default function SponsorshipPage() {
         </div>
         <p className="text-xs text-[#4a4a42] leading-relaxed">
           Hawkez Haven is a dedicated, self-funded grassroots equine rehabilitation haven based in New Zealand. 
-          Sponsorship contributions and donations directly support veterinary care, professional farrier services, quality nutrition and rehabilitation supplies for our horses. 
-          Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions directly support the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.
+          Sponsorship contributions and donations help towards veterinary care, professional farrier services, quality nutrition and rehabilitation supplies for our horses. 
+          Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions contribute towards the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.
         </p>
       </section>
 
