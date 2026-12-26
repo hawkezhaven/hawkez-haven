@@ -308,7 +308,7 @@ export default function Index() {
               </h3>
               <p className="mt-2 text-sm text-[#4a4a42] leading-relaxed">
                 {isWinter
-                  ? "Hawkez Haven does not rehome horses during winter. Adoption listings are paused and removed for the winter months. We will reconsider suitable horses for listing when the season has passed and conditions are right."
+                  ? "Hawkez Haven does not rehome horses during winter. Adoption listings are paused and removed for the winter months. Foster, lease and grazing enquiries remain open all year, and we will reconsider suitable horses for adoption listing when the season has passed and conditions are right."
                   : "Ritz is currently open for adoption applications from suitable, approved homes. Every horse is assessed individually, and we do not rush a placement. Adoption listings are paused and removed during winter, because horse welfare and a safe transition come first."}
               </p>
               <div className="mt-4">
