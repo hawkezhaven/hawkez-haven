@@ -33,7 +33,7 @@ const horses: Horse[] = [
     placement: "Placement: Adoption / Trial",
     paragraphs: [
       "Current adoption contribution: Blue Foundation — $1,000–$2,500 NZD.",
-      "Ritz is enjoying road and river pleasure hacking, with his schooling and ridden education continuing to develop as he comes back into work following winter.",
+      "Ritz is ready for his next chapter and is currently open for adoption applications from suitable, approved homes. He is enjoying road and river pleasure hacking, with his schooling and ridden education continuing to develop.",
       "As more education, experience and progress are invested in him, his adoption contribution tier may be reviewed to reflect that development.",
     ],
     photos: [{ src: ritzPhoto, alt: "Ritz standing in a green paddock at Hawkez Haven", position: "50% 32%" }],
@@ -94,7 +94,13 @@ export default function AdoptLeasePage() {
               person through consistency, kindness, understanding and a commitment to their ongoing
               welfare.
             </p>
-            <p className="text-[#f5f0e8] font-medium">Our priority is always the right match.</p>
+            <p>
+              We do not rehome horses during winter. Any horses listed for adoption are removed
+              from our adoption listings for the winter months, and opportunities are only
+              advertised again when conditions are suitable for the horse and a responsible
+              transition can be planned.
+            </p>
+            <p className="text-[#f5f0e8] font-medium">Our priority is always the right match, at the right time of year.</p>
           </div>
         </div>
       </section>
