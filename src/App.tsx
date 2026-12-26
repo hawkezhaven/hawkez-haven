@@ -6,6 +6,7 @@ import AppLayout from "./components/layout/AppLayout.tsx";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import AboutPage from "./pages/about.tsx";
+import FounderStoryPage from "./pages/founder-story.tsx";
 import AdoptionPage from "./pages/adoption.tsx";
 import HorsesPage from "./pages/horses/index.tsx";
 import HorseDetailPage from "./pages/horses/detail.tsx";
@@ -50,6 +51,7 @@ export default function App() {
           <Route element={<AppLayout />}>
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<AboutPage />} />
+            <Route path="/founder-story" element={<FounderStoryPage />} />
             <Route path="/hall-of-respect" element={<HallOfRespectPage />} />
             <Route path="/horses" element={<HorsesPage />} />
             <Route path="/horses/:id" element={<HorseDetailPage />} />
