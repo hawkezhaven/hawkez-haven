@@ -13,6 +13,7 @@ type Meta = { title: string; description: string; canonical?: string };
 const PAGE_META: Record<string, Meta> = {
   "/": { title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION },
   "/about": { title: "About Hawkez Haven | Horse Rescue & Rehabilitation NZ", description: "Learn about Hawkez Haven, founded by Heather Hawker (also known as Heather Rankin and Hawkez), and our welfare-first approach to horse rescue, rehabilitation and responsible rehoming." },
+  "/founder-story": { title: "Heather Hawker | Founder of Hawkez Haven – Second Chances", description: "Read the story of Heather Hawker, also known as Heather Rankin and Hawkez, founder of Hawkez Haven – Second Chances in Ashhurst, Manawatū, New Zealand." },
   "/horses": { title: "Our Horses | Hawkez Haven Horse Rescue NZ", description: "Meet the horses of Hawkez Haven and follow their individual journeys through rescue, rehabilitation, recovery and responsible rehoming." },
   "/adoption": { title: "Horse Adoption NZ | Rescue Horse Adoption | Hawkez Haven", description: "Adopt a rescue horse in New Zealand through Hawkez Haven. Our welfare-first process matches horses with suitable homes and provides ongoing support." },
   "/adopt-lease": { title: "Adopt or Lease a Horse | Hawkez Haven – Second Chances", description: "Explore individual horse placement opportunities at Hawkez Haven. Adoption listings pause during winter because we do not rehome horses through winter, while foster, lease and grazing enquiries remain open year-round. Approved homes and welfare-led arrangements only." },
@@ -184,7 +185,7 @@ export default function SEO() {
       worksFor: { "@id": `${SITE}/#organisation` },
     });
     setStructuredData("hawkez-haven-website-schema", { "@context": "https://schema.org", "@type": "WebSite", name: "Hawkez Haven", url: SITE, inLanguage: "en-NZ", description: DEFAULT_DESCRIPTION, keywords: AI_KEYWORDS, publisher: { "@id": `${SITE}/#organisation` } });
-    setStructuredData("hawkez-haven-page-schema", { "@context": "https://schema.org", "@type": "WebPage", name: meta.title, url: canonical, description: meta.description, inLanguage: "en-NZ", isPartOf: { "@type": "WebSite", name: "Hawkez Haven", url: SITE }, about: { "@id": `${SITE}/#organisation` }, keywords: AI_KEYWORDS });
+    setStructuredData("hawkez-haven-page-schema", { "@context": "https://schema.org", "@type": "WebPage", name: meta.title, url: canonical, description: meta.description, inLanguage: "en-NZ", isPartOf: { "@type": "WebSite", name: "Hawkez Haven", url: SITE }, about: pathname === "/founder-story" ? [{ "@id": `${SITE}/#organisation` }, { "@id": `${SITE}/#heather-hawker` }] : { "@id": `${SITE}/#organisation` }, keywords: AI_KEYWORDS });
 
     const service = SERVICE_PAGES[pathname];
     if (service) {
