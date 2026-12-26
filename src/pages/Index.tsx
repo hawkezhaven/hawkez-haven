@@ -303,17 +303,17 @@ export default function Index() {
                 Adoption Intake Notice
               </div>
               <h3 className="mt-2 font-serif text-xl text-[#1a1a18]">
-                First Intake Opening Late Spring / Summer
+                Ritz is ready for his next chapter
               </h3>
               <p className="mt-2 text-sm text-[#4a4a42] leading-relaxed">
-                Our rehabilitation candidates are currently finishing their groundwork and trust education. Applications for our very first intake of ready-to-rehome horses will officially open as the warmer weather arrives.
+                Ritz is currently open for adoption applications from suitable, approved homes. Every horse is assessed individually, and we do not rush a placement. Hawkez Haven does not rehome horses during winter; any adoption listings are paused and removed for the winter months, then reconsidered when conditions are suitable.
               </p>
               <div className="mt-4">
                 <Link
-                  to="/horses"
+                  to="/adopt-lease"
                   className="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-[#8c6e1e] hover:text-[#b8922a] transition-colors"
                 >
-                  View candidates in education <ArrowUpRight size={13} />
+                  View current opportunities <ArrowUpRight size={13} />
                 </Link>
               </div>
             </div>
