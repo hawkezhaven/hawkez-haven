@@ -8,6 +8,7 @@ const PREVIEW_HORSES = HORSES.slice(0, 4);
 const SPONSOR_HORSES = HORSES.filter(h => h.status === "Permanent Resident" || h.ownershipTags?.includes("Long-term Lease")).slice(0, 4);
 
 export default function Index() {
+  const isWinter = [5, 6, 7].includes(new Date().getMonth());
   return (
     <div className="bg-[#f5f0e8]">
      {/* ── Hero ─────────────────────────────────────────── */}
@@ -303,17 +304,19 @@ export default function Index() {
                 Adoption Intake Notice
               </div>
               <h3 className="mt-2 font-serif text-xl text-[#1a1a18]">
-                Ritz is ready for his next chapter
+                {isWinter ? "Seasonal rehoming pause" : "Ritz is ready for his next chapter"}
               </h3>
               <p className="mt-2 text-sm text-[#4a4a42] leading-relaxed">
-                Ritz is currently open for adoption applications from suitable, approved homes. Every horse is assessed individually, and we do not rush a placement. Hawkez Haven does not rehome horses during winter; any adoption listings are paused and removed for the winter months, then reconsidered when conditions are suitable.
+                {isWinter
+                  ? "Hawkez Haven does not rehome horses during winter. Adoption listings are paused and removed for the winter months. We will reconsider suitable horses for listing when the season has passed and conditions are right."
+                  : "Ritz is currently open for adoption applications from suitable, approved homes. Every horse is assessed individually, and we do not rush a placement. Adoption listings are paused and removed during winter, because horse welfare and a safe transition come first."}
               </p>
               <div className="mt-4">
                 <Link
-                  to="/adopt-lease"
+                  to={isWinter ? "/horses" : "/adopt-lease"}
                   className="inline-flex items-center gap-1.5 text-xs font-medium uppercase tracking-wider text-[#8c6e1e] hover:text-[#b8922a] transition-colors"
                 >
-                  View current opportunities <ArrowUpRight size={13} />
+                  {isWinter ? "Meet the horses in our care" : "View current opportunities"} <ArrowUpRight size={13} />
                 </Link>
               </div>
             </div>
