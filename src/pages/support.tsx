@@ -10,12 +10,12 @@ const SHOP_SECTIONS = [
     id: "feed",
     title: "Feed & Hay",
     subtitle: "The simplest gift is often the most important.",
-    desc: "Hay is the heart of every horse's day. Your gift fills a belly, warms a spirit and keeps a horse ready to heal.",
+    desc: "Hay is an essential part of every horse's day. Your contribution helps towards the cost of keeping our horses fed while they recover and rebuild.",
     items: [
       { name: "Buy a Bale of Hay", desc: "A bale of hay to help keep our horses fed — a simple, direct contribution to their daily care.", amount: 15 },
       { name: "Help Buy a Bale of Baleage", desc: "A contribution toward purchasing baleage for our herd. Baleage costs can vary, and every contribution helps us get there.", amount: 50 },
-      { name: "Feed a Horse for a Week", desc: "A week's worth of chaff, feed and hay makes a real difference, especially during rehabilitation.", amount: 90 },
-      { name: "Winter Feed Appeal", desc: "Winter grass disappears fast in New Zealand. Help us keep every horse full and warm when the paddocks are bare.", amount: 150 },
+      { name: "Feed a Horse for a Week", desc: "Contributes towards the weekly cost of chaff, feed and hay for horses in rehabilitation. Actual costs vary between horses.", amount: 90 },
+      { name: "Winter Feed Appeal", desc: "Contributes towards additional hay and feed costs when winter grazing is limited.", amount: 150 },
     ],
   },
   {
@@ -25,10 +25,10 @@ const SHOP_SECTIONS = [
     desc: "From the first intake exam to ongoing dental and parasite management, veterinary care is the foundation of every second chance.",
     items: [
       { name: "Vet Visit", desc: "A routine check-up, vaccination or dental float keeps our horses healthy and comfortable.", amount: 80 },
-      { name: "Emergency Vet Fund", desc: "When a horse arrives injured or falls ill overnight, this fund lets us act immediately — no delays.", amount: 200 },
+      { name: "Emergency Vet Fund", desc: "Contributes towards urgent veterinary costs when a horse arrives injured or becomes unwell. The amount available depends on donations received and the needs of the horses.", amount: 200 },
       { name: "Dental Care", desc: "Proper dental work prevents weight loss, behavioural issues and long-term pain.", amount: 120 },
       { name: "Worming Treatment", desc: "Regular drenching protects horses from internal parasites that drain condition and cause colic.", amount: 30 },
-      { name: "Medication Fund", desc: "From joint support to antibiotics — this fund covers ongoing prescriptions for horses with chronic needs.", amount: 60 },
+      { name: "Medication Fund", desc: "Contributes towards prescribed medication and ongoing health needs where required. Medication is provided under veterinary guidance.", amount: 60 },
     ],
   },
   {
@@ -68,7 +68,7 @@ export default function SupportPage() {
           </div>
           <h1 className="mt-6 font-serif text-5xl md:text-6xl text-[#f5f0e8] leading-tight max-w-3xl">Be part of every journey.</h1>
           <p className="mt-6 text-lg text-[#f5f0e8]/70 max-w-2xl leading-relaxed">
-            Contributions help towards the costs of feed, farrier, vet, or the quiet comfort of knowing someone cares.
+            Your contributions help towards the costs of feed, hoof care, veterinary treatment, equipment and the everyday needs of the horses in our care.
           </p>
         </div>
       </section>
@@ -118,7 +118,7 @@ export default function SupportPage() {
         </section>
       ))}
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"><div className="max-w-3xl mx-auto"><p className="text-sm text-[#4a4a42] leading-relaxed">The item amounts shown are contributions towards the costs described. Contributions may be pooled and used where they are most needed for the horses in our care, and do not guarantee that a specific item will be purchased or a specific expense will be covered.</p><p className="mt-4 text-sm text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions directly support the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.</p></div></section><section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"><div className="max-w-3xl mx-auto"><p className="text-sm text-[#4a4a42] leading-relaxed">The item amounts shown are contributions towards the costs described. Contributions may be pooled and used where they are most needed for the horses in our care, and do not guarantee that a specific item will be purchased or a specific expense will be covered.</p><p className="mt-4 text-sm text-[#4a4a42] leading-relaxed">Hawkez Haven – Second Chances is currently independently operated and is not yet a registered charitable organisation. We are working towards establishing an appropriate formal charitable structure as the rescue continues to grow. All donations and sponsorship contributions contribute towards the care, rehabilitation, welfare and ongoing needs of the horses in our care. Contributions are not currently tax-deductible.</p></div></section><section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="max-w-xl mx-auto text-center">
           <div className="flex items-center justify-center gap-3 mb-8">
             <span className="block h-px w-8 bg-[#b8922a]" />
