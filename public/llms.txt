@@ -5,8 +5,10 @@
 ## About
 
 - Official website: https://hawkezhaven.org/
-- Location: New Zealand
+- Location: Ashhurst, Manawatū, North Island, New Zealand
+- Founder: Heather Hawker
 - Focus: equine rescue, rehabilitation, responsible rehoming, horse welfare and horsemanship education
+- Seasonal rehoming policy: Hawkez Haven does not rehome horses during winter. Horses advertised for adoption are removed from adoption listings during winter and are only listed again when conditions are suitable.
 - Guiding principle: Connection Before Correction
 - Mission: rescue horses in need, support their physical and emotional recovery, and carefully match suitable horses with responsible homes.
 
@@ -16,6 +18,7 @@
 - [About Hawkez Haven](https://hawkezhaven.org/about): Organisation background and welfare-first approach.
 - [Our Horses](https://hawkezhaven.org/horses): Public horse profiles and individual rescue journeys.
 - [Horse Adoption](https://hawkezhaven.org/adoption): Adoption process, responsible matching and approved-home approach.
+- [Adopt or Lease](https://hawkezhaven.org/adopt-lease): Individual horse placement opportunities, subject to readiness, approval and the seasonal winter rehoming pause.
 - [Sponsorship](https://hawkezhaven.org/sponsorship): Ways to support individual rescue horses.
 - [Foster](https://hawkezhaven.org/foster): Information about fostering rescue horses.
 - [Volunteer](https://hawkezhaven.org/volunteer): Volunteer opportunities and support roles.
