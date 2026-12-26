@@ -118,7 +118,7 @@ export default function AdoptLeasePage() {
         </div>
         {isWinter && (
           <p className="mt-6 max-w-3xl rounded-2xl border border-[#ddd4be] bg-white/70 p-5 text-sm leading-relaxed text-[#4a4a42]">
-            Adoption listings are paused for winter. Hawkez Haven does not rehome horses during this season, so horses who would otherwise be listed for adoption have been temporarily removed. Lease enquiries may still be considered individually where appropriate and welfare allows.
+            Adoption listings are paused for winter. Hawkez Haven does not rehome horses during this season, so horses who would otherwise be listed for adoption have been temporarily removed. Foster, lease and grazing enquiries remain open throughout the year and are considered individually, with each horse's welfare and suitability guiding any arrangement.
           </p>
         )}
         <div className="grid md:grid-cols-2 gap-8 mt-10">
