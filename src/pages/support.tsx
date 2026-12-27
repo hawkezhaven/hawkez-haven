@@ -161,6 +161,9 @@ export default function SupportPage() {
           <a href={GIVEALITTLE_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-7 py-3 bg-[#b8922a] text-white text-sm font-medium rounded-full hover:bg-[#8c6e1e] transition-colors cursor-pointer">
             Donate via Givealittle <ArrowRight size={16} />
           </a>
+          <Link to="/gift-card" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">
+            Gift Cards <ArrowRight size={16} />
+          </Link>
           <Link to="/contact" className="inline-flex items-center gap-2 px-7 py-3 border border-[#1a1a18] text-[#1a1a18] text-sm font-medium rounded-full hover:bg-[#1a1a18] hover:text-[#f5f0e8] transition-colors cursor-pointer">
             Get in Touch <ArrowRight size={16} />
           </Link>
