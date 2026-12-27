@@ -21,7 +21,7 @@ export default function Footer() {
         <div>
           <p className="text-[0.65rem] tracking-[0.18em] uppercase font-medium text-[#b8922a]">Get Involved</p>
           <ul className="mt-5 space-y-3">
-            {[{ label: "Volunteer", href: "/volunteer" }, { label: "Education & Horsemanship", href: "/education" }, { label: "Support & Donate", href: "/support" }, { label: "The Hub", href: "/hub" }, { label: "Privacy Statement", href: "/privacy" }, { label: "Terms of Use", href: "/terms" }].map(({ label, href }) => <li key={label}><Link to={href} className="text-sm text-[#f5f0e8]/75 hover:text-[#b8922a] transition-colors">{label}</Link></li>)}
+            {[{ label: "Volunteer", href: "/volunteer" }, { label: "Education & Horsemanship", href: "/education" }, { label: "Support & Donate", href: "/support" }, { label: "Gift Cards", href: "/gift-card" }, { label: "The Hub", href: "/hub" }, { label: "Privacy Statement", href: "/privacy" }, { label: "Terms of Use", href: "/terms" }].map(({ label, href }) => <li key={label}><Link to={href} className="text-sm text-[#f5f0e8]/75 hover:text-[#b8922a] transition-colors">{label}</Link></li>)}
           </ul>
         </div>
 
